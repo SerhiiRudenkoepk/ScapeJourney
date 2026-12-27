@@ -1,7 +1,7 @@
 async function get(url){
  const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),9000)
  try{
- const r=await fetch(url,{headers:{Accept:'application/json','User-Agent':'ScapeJourney/1.0 (OSRS fan handbook)'},signal:controller.signal,redirect:'error',cf:{cacheTtlByStatus:{'200-299':120,'400-599':0},cacheEverything:true}})
+ const r=await fetch(url,{headers:{Accept:'application/json','User-Agent':'ScapeJourney/1.0 (OSRS fan handbook)'},signal:controller.signal,redirect:'manual',cf:{cacheTtlByStatus:{'200-299':120,'400-599':0},cacheEverything:true}})
  if(!r.ok)return {error:r.status}
  return {data:await r.json()}
  }catch{return {error:503}}finally{clearTimeout(timer)}
