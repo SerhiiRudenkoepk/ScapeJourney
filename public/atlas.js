@@ -7,9 +7,9 @@ const atlasWiki=(t,l=t)=>wiki(encodeURIComponent(t.replaceAll(' ','_')),esc(l))
 const atlasId=(k,r)=>k==='items'?r[0]:encodeURIComponent(r[0].replaceAll(' ','_')).replaceAll("'",'%27')
 const atlasLink=(k,r,label)=>anchor(k+'/'+atlasId(k,r),label||(k==='npcs'?npcPortrait(r[0]):'')+esc(r[0]))
 function npcPortrait(name){
- return '<span class=portrait aria-hidden=true><span>'+esc(name.replace(/[^A-Za-z]/g,'').slice(0,1)||'•')+'</span><img alt="" loading=lazy width=52 height=52 src="/api/portrait/'+encodeURIComponent(name)+'" onerror="this.remove()"></span>'
+ return '<span class=portrait aria-hidden=true><span>'+esc(name.replace(/[^A-Za-z]/g,'').slice(0,1)||'•')+'</span><img alt="" loading=lazy width=52 height=52 src="'+apiUrl('/api/portrait/'+encodeURIComponent(name))+'" onerror="this.remove()"></span>'
 }
-const atlasImage=id=>'<img class="itemArt" width="36" height="32" alt="" loading="lazy" src="/api/atlas/icon/'+id+'">'
+const atlasImage=id=>'<img class="itemArt" width="36" height="32" alt="" loading="lazy" src="'+apiUrl('/api/atlas/icon/'+id)+'">'
 const atlasInfo=(label,content)=>content?'<section class="atlasBlock"><h3>'+label+'</h3>'+content+'</section>':''
 const atlasReg=r=>!r||/^(no|general|n\/a)$/i.test(r)?'':r.replaceAll('&',', ')
 function isKnown(name){
@@ -52,7 +52,7 @@ async function prices(){
  if(Date.now()-(atlasState.fetched||0)<60000)return atlasState.market
  if(!atlasState.wait)atlasState.wait=(async()=>{
  try{
- const r=await fetch('/api/atlas/prices',{cache:'no-cache'})
+ const r=await fetch(apiUrl('/api/atlas/prices'),{cache:'no-cache'})
  if(!r.ok)throw Error()
  atlasState.market=await r.json();atlasState.stale=false
  }catch{if(!atlasState.market)atlasState.market=await atlasRead('market');atlasState.stale=true}
@@ -87,7 +87,7 @@ function itemCard(row,root){
  const extras=same.length?atlasInfo('Related variants',[...new Map(same.map(a=>[a[1],a])).values()].slice(0,20).map(a=>atlasLink('items',a,esc(a[1]))).join(' · ')):''
  methods.innerHTML=(itemMethods(shard[id]||{})||'<p>No structured method is recorded for this variant. Check the linked Wiki page for quest, event or other requirements.</p>')+extras
  }).catch(()=>methods.textContent='The local sources could not be loaded.')
- fetch('/api/atlas/intro/'+id).then(r=>r.json()).then(data=>{
+ fetch(apiUrl('/api/atlas/intro/'+id)).then(r=>r.json()).then(data=>{
  const refs=data.links.filter(t=>{const z=atlasState.byName.get(t.toLowerCase());return z&&z[0]!==id})
  explain.innerHTML=atlasInfo('Item guide',esc(data.intro)+(data.obtain?'<p>'+esc(data.obtain)+'</p>':'')+(refs.length?'<div class="parts">'+refs.map(itemRef).join('')+'</div>':''))
  }).catch(()=>explain.textContent='')

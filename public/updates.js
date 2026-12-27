@@ -22,7 +22,7 @@ async function readFeed(path){
  let saved
  try{saved=JSON.parse(localStorage.getItem(key))}catch{}
  try{
- const res=await fetch('/api/feed/'+path,{signal:AbortSignal.timeout(21000)})
+ const res=await fetch(apiUrl('/api/feed/'+path),{signal:AbortSignal.timeout(21000)})
  if(!res.ok)throw Error()
  const data=await res.json()
  if(data.snapshot&&saved&&saved.time>Date.UTC(2026,11,26))return {...saved,offline:true}

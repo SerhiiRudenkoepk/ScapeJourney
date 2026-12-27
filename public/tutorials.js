@@ -46,7 +46,7 @@ function beginner(n){
  const lessons=firstSteps[n]
  return '<details class=starter><summary>Beginner tutorial · '+n+'</summary>'+lessons.map(({title,image,items,steps},i)=>{
  const link=i===0?starterQuest[n]:n==='Hunter'?'Bone Voyage':null
- const gear=items?'<div class=starterKit>'+items.split(',').map(id=>anchor('items/'+id,atlasImage(id).replace('/api/atlas/icon/'+id,'/starter/'+id+'.png')+esc(starterItems[id]))).join('')+'</div>':''
+ const gear=items?'<div class=starterKit>'+items.split(',').map(id=>anchor('items/'+id,atlasImage(id).replace(apiUrl('/api/atlas/icon/'+id),'starter/'+id+'.png')+esc(starterItems[id]))).join('')+'</div>':''
  return '<details><summary><span>'+(i+1)+'</span>'+esc(title)+'</summary><div class=walkthrough>'+(link?'<div>Related quest · '+questGate(link)+'</div>':'')+gear+'<ol>'+steps.map(s=>'<li>'+spot(s)+'</li>').join('')+'</ol>'+(image?evidence(26+Number(image)):'')+'</div></details>'
  }).join('')+'</details>'
 }

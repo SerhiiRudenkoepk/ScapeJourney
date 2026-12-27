@@ -89,7 +89,7 @@ const expeditions={
 const encounterIndex=[...raids.map(([n,p,t,steps],i)=>['raids/'+i,n,t+' '+steps.flat().join(' ')]),...Object.entries(caverns).map(([n,[r]])=>['lands/'+atlasId('lands',[n]),esc(n),r+' dungeon'])]
 const evidence=i=>{
  const f=footage[i],src='https://oldschool.runescape.wiki/images/'+encodeURIComponent(f.replaceAll(' ','_'))
- return '<figure class=footage>'+(f.endsWith('.mp4')?'<video controls playsinline preload=none src="/api/footage/'+i+'" onerror="if(!this.dataset.retry){this.dataset.retry=1;this.src=this.dataset.original}" data-original="'+esc(src)+'"></video>':'<a target=_blank rel=noopener href="'+src+'"><img loading=lazy alt="'+esc(f.split('.')[0])+'" src="/api/footage/'+i+'" onerror="this.onerror=null;this.src=this.parentElement.href"></a>')+'<figcaption>'+atlasWiki('File:'+f,'Gameplay · Jagex / OSRS Wiki')+'</figcaption></figure>'
+ return '<figure class=footage>'+(f.endsWith('.mp4')?'<video controls playsinline preload=none src="'+apiUrl('/api/footage/'+i)+'" onerror="if(!this.dataset.retry){this.dataset.retry=1;this.src=this.dataset.original}" data-original="'+esc(src)+'"></video>':'<a target=_blank rel=noopener href="'+src+'"><img loading=lazy alt="'+esc(f.split('.')[0])+'" src="'+apiUrl('/api/footage/'+i)+'" onerror="this.onerror=null;this.src=this.parentElement.href"></a>')+'<figcaption>'+atlasWiki('File:'+f,'Gameplay · Jagex / OSRS Wiki')+'</figcaption></figure>'
 }
 function battleLinks(k='combat'){return '<div class=worldTabs>'+['combat','dungeons','raids'].map(t=>anchor(t,cats[t][0],k===t?'current':'')).join('')+'</div>'}
 function encounters(k,id,s){

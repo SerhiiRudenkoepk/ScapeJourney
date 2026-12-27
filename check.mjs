@@ -2,7 +2,7 @@ import vm from 'node:vm'
 import fs from 'node:fs'
 import assert from 'node:assert/strict'
 let els={},document={querySelector:s=>s==="#ulist"?null:els[s]??={}}
-vm.runInNewContext(['data','guides','lab','journey','trail','routes','catalog','sprites','unlocks','updates','atlas','guide-data','intros','voices','season','expansion','media','field','tutorials','collections-data','collections','portal'].map(n=>fs.readFileSync('public/'+n+'.js','utf8').split('window.onhashchange=')[0]).join('\n;\n')+`
+vm.runInNewContext(['data','guides','lab','journey','api-config','trail','routes','catalog','sprites','unlocks','updates','atlas','guide-data','intros','voices','season','expansion','media','field','tutorials','collections-data','collections','portal'].map(n=>fs.readFileSync('public/'+n+'.js','utf8').split('window.onhashchange=')[0]).join('\n;\n')+`
 assert.equal(companions.length,83)
 assert.equal(feats.length,1147)
 assert.equal(new Set(collectionIndex().map(z=>z[0])).size,1232)

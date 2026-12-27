@@ -86,7 +86,7 @@ function mapView(n,point,caption){
  const [x,y,plane=0]=point||locations[n],cx=(x-960+.5)*2,cy=(y-1216+.5)*2
  let tiles=''
  for(let a=Math.floor((cx-285)/256);a<=Math.floor((cx+285)/256);a++)for(let b=Math.floor((cy-118)/256);b<=Math.floor((cy+118)/256);b++){
- tiles+='<img alt="" width=256 height=256 style="left:calc(50% + '+(256*a-cx)+'px);top:calc(50% + '+(cy-256*(b+1))+'px)" src="/api/maps/'+plane+'/'+a+'/'+b+'.png" onerror="if(!this.dataset.retry){this.dataset.retry=1;this.src=\'https://raw.githubusercontent.com/Explv/osrs_map_tiles/master/'+plane+'/7/'+a+'/'+b+'.png\'}else{this.hidden=true;this.parentElement.classList.add(\'missing\')}">'
+ tiles+='<img alt="" width=256 height=256 style="left:calc(50% + '+(256*a-cx)+'px);top:calc(50% + '+(cy-256*(b+1))+'px)" src="'+apiUrl('/api/maps/'+plane+'/'+a+'/'+b+'.png')+'" onerror="if(!this.dataset.retry){this.dataset.retry=1;this.src=\'https://raw.githubusercontent.com/Explv/osrs_map_tiles/master/'+plane+'/7/'+a+'/'+b+'.png\'}else{this.hidden=true;this.parentElement.classList.add(\'missing\')}">'
  }
  return '<figure class=locator><a title="Open interactive map" target=_blank rel=noopener href="https://explv.github.io/?centreX='+x+'&centreY='+y+'&centreZ='+plane+'&zoom=7"><span class=mapcrop role=img aria-label="'+esc(n)+' area">'+tiles+'<i>×</i><em>Incomplete tiles · open full map ↗</em></span>Open map ↗ · '+x+', '+y+'</a><figcaption>'+(caption||approach[n]||'Area or approach')+' · Jagex via Explv. Newer areas may be missing.</figcaption></figure>'
 }

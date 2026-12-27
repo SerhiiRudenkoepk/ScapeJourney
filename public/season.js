@@ -25,7 +25,7 @@ function updateSeason(){
  paint()
  if(Date.now()-checkedHoliday<900000)return
  checkedHoliday=Date.now()
- fetch('/api/season').then(r=>r.ok?r.json():null).then(e=>{
+ fetch(apiUrl('/api/season')).then(r=>r.ok?r.json():null).then(e=>{
  if(!activeSeason(e)||e.page===holiday.page)return
  holiday=e
  const current=$('#holiday')

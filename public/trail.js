@@ -34,8 +34,9 @@ function importData(data){
 }
 async function refreshPlayer(){ if(!user)return character()
  if(busy)return
+ if(onGitHubPages&&!SCAPEJOURNEY_API.trim()){note="Live sync needs a connected backend. Saved data kept.";drawTrail();return}
  busy=true;$("#trail").hidden=false;note='Looking up '+user+'…';drawTrail()
- try{const r=await fetch('/api/player?name='+encodeURIComponent(user),{signal:AbortSignal.timeout(14000)})
+ try{const r=await fetch(apiUrl('/api/player?name='+encodeURIComponent(user)),{signal:AbortSignal.timeout(14000)})
  if(!r.ok)throw Error();importData(await r.json())
  }catch{note='Lookup unavailable. Saved data kept. Try again later.'}
  finally{busy=false;render()}
