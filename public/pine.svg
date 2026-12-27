@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="164" height="22" viewBox="0 0 164 22">
+ <defs>
+  <g id="twig" stroke-linecap="round">
+   <path d="M0 10L10 6M2 12L15 10M5 11L17 16M11 11L20 6" stroke="#163b2a" stroke-width="4"/>
+   <path d="M0 12L11 5M3 11L18 8M7 12L16 16M10 10L19 6" stroke="#34724a" stroke-width="2.8"/>
+   <path d="M1 12L8 9M6 9L11 8M9 13L16 14M13 11L19 8" stroke="#72a956" stroke-width="1.25"/>
+  </g>
+  <g id="berry" stroke="#811b26" fill="#db3035" stroke-width=".75">
+   <circle cx="0" cy="0" r="3"/><circle cx="6" cy="1" r="3"/><circle cx="2" cy="5" r="3"/>
+   <path stroke="#ffd19e" stroke-width="1.6" d="M-1 -1h1M5 0h1M1 4h1"/>
+  </g>
+  <radialGradient id="light"><stop stop-color="white"/><stop offset=".25" stop-color="currentColor"/><stop offset="1" stop-color="currentColor" stop-opacity="0"/></radialGradient>
+  <g id="lamp"><circle r="6" fill="url(#light)"/><circle r="1.65" fill="#fffae7"/></g>
+ </defs>
+ <path d="M0 10Q41 16 82 10T164 10" fill="none" stroke="#173528" stroke-width="5"/>
+ <use href="#twig"/><use href="#twig" x="16" y="2"/><use href="#twig" x="32" y="3"/><use href="#twig" x="48" y="2"/><use href="#twig" x="64" y="1"/><use href="#twig" x="80"/><use href="#twig" x="96" y="-2"/><use href="#twig" x="112" y="-3"/><use href="#twig" x="128" y="-2"/><use href="#twig" x="144" y="-1"/>
+ <use href="#berry" x="11" y="8"/><use href="#berry" x="98" y="7"/>
+ <use href="#lamp" x="33" y="14" color="#ffd36c"/><use href="#lamp" x="61" y="12" color="#86eeff"/><use href="#lamp" x="82" y="10" color="#ffca48"/><use href="#lamp" x="122" y="9" color="#ff986a"/><use href="#lamp" x="151" y="11" color="#ffe666"/>
+</svg>

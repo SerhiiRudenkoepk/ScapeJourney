@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="246" height="22" viewBox="0 0 246 22">
+ <defs>
+  <linearGradient id="glass"><stop stop-color="#6ea0bd"/><stop offset=".33" stop-color="#fff"/><stop offset=".57" stop-color="#b6e2fc"/><stop offset="1" stop-color="#6995b2"/></linearGradient>
+  <linearGradient id="snow" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".45" stop-color="#f8ffff"/><stop offset="1" stop-color="#a1c9df"/></linearGradient>
+  <path id="ice" d="M-3 0L-2 4 -1 5 -1 9 0 15 1 11 2 4 3 2 3 0Z" fill="url(#glass)"/>
+ </defs>
+ <g transform="translate(0 5)">
+  <use href="#ice" x="6" transform="scale(1 .26)"/><use href="#ice" x="13" transform="scale(1 .72)"/><use href="#ice" x="19" transform="scale(1 .38)"/>
+  <use href="#ice" x="38" transform="scale(1 .34)"/><use href="#ice" x="47" transform="scale(1 .58)"/>
+  <use href="#ice" x="76" transform="scale(1 .32)"/><use href="#ice" x="82"/><use href="#ice" x="87" transform="scale(1 .46)"/><use href="#ice" x="93" transform="scale(1 .61)"/>
+  <use href="#ice" x="123" transform="scale(1 .42)"/><use href="#ice" x="153" transform="scale(1 .67)"/><use href="#ice" x="159" transform="scale(1 .34)"/>
+  <use href="#ice" x="198" transform="scale(1 .4)"/><use href="#ice" x="207" transform="scale(1 .83)"/><use href="#ice" x="212" transform="scale(1 .35)"/><use href="#ice" x="226" transform="scale(1 .27)"/>
+ </g>
+ <path d="M0 3Q10 1 18 2T49 3Q56 5 64 3Q75 0 93 2T123 3T152 2T181 4Q197 0 211 2T246 3V6L226 6L222 5L207 7L197 6L182 5L157 7L134 5L111 6L91 6L82 8L62 5L45 7L26 5L11 7L0 6Z" fill="url(#snow)"/>
+ <path d="M2 4H18M60 4L78 3H92M143 3H157M193 4L205 3" stroke="#fff" stroke-width="1.5"/>
+</svg>

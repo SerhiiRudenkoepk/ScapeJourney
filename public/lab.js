@@ -1,0 +1,37 @@
+const $=s=>document.querySelector(s),views=['Quest handbook','Dusk archive','Regional gazetteer','Adventurer’s journal','Quest route','Rewards ledger','Field guide','Supply index','Quest board','Evening planner'],titles=['Free-to-play quests','Quest archive','Explore Gielinor','Adventure journal','Recommended quest order','Quest rewards','Quest field guide','Items to bring','Quest progress','Plan a session'],q=quests.slice(0,22),statusNames=['Not started','In progress','Completed','Locked'],symbols=['○','▶','✓','◆'],pop=$('#pop'),lookup=id=>q.find(x=>x.id===id);
+q.forEach((x,i)=>{[x.area,x.npc,x.items,x.reward]=details[i];x.pic=i<15?i:[8,3,6,11,5,14,15][i-15];x.idx=i+1;x.year=({prince:2001,shield:2001,runes:2003,misthalin:2017})[x.id]||x.year});
+let v=Math.min(10,Math.max(1,parseInt(location.hash.slice(1))||1)),user=localStorage.person||'',progress,filter='All',order='Journey',sel='runes',time=30;
+function load(){progress=JSON.parse(localStorage['user:'+user.toLowerCase()]||'{}');delete progress.mining;sel=q.find(x=>progress[x.id]===1)?.id||q.find(x=>!progress[x.id])?.id||'cook'}
+load();
+const points=()=>q.reduce((n,x)=>n+(progress[x.id]===2?x.qp:0),0),st=x=>progress[x.id]||(x.qpReq>points()?3:0),req=x=>x.qpReq?x.qpReq+' QP':x.id==='knight'?'10 Mining':x.id==='shield'?'Partner':x.combat?'Combat':'None tracked';
+const btn=(a,t,c='')=>'<button class="'+c+'" data-a="'+a+'">'+t+'</button>',img=x=>'<div class=art style="background-position:'+x.pic%4*100/3+'% '+Math.floor(x.pic/4)*100/3+'%"></div>',icon=x=>'<img alt="" src="icons/'+x.id+'.png">',badge=x=>'<span class="badge s'+st(x)+'">'+symbols[st(x)]+' '+statusNames[st(x)]+'</span>',link=(x,quick=false)=>'<a target="_blank" rel=noopener href="https://oldschool.runescape.wiki/w/'+encodeURIComponent(x.name.replaceAll(' ','_'))+(quick?'/Quick_guide':'')+'">'+(quick?'Quick guide':'Full Wiki guide')+' ↗</a>';
+function card(x){return '<article><div class=crop>'+img(x)+'</div><div class=inside>'+badge(x)+'<h2>'+x.name+'</h2><p>'+x.description+'</p><dl>'+[['Start',x.npc],['Location',x.area],['Difficulty',x.difficulty+' · ~'+x.minutes+' min'],['Requirements',x.qpReq?points()+' / '+x.qpReq+' quest points':req(x)],['Preparation',x.items],['Reward',x.reward],['Quest points',x.qp]].map(([a,b])=>'<dt>'+a+'</dt><dd>'+b+'</dd>').join('')+'</dl><div class=actions>'+[1,2,0].filter(n=>n!==st(x)&&!(n===0&&st(x)===3)).map(n=>btn('set:'+x.id+':'+n,['Reset','Start quest','Mark complete'][n],n?'primary':'')).join('')+'</div><div class=links>'+link(x,true)+link(x)+'</div></div></article>'}
+function row(x){return btn('q:'+x.id,icon(x)+'<span><b>'+x.name+'</b><small>'+x.area+' · '+x.difficulty+' · '+x.qp+' QP</small></span>'+badge(x),'row '+(x.id===sel?'chosen':''))}
+function table(arr,reward=false){return '<div class=scroll><table><thead><tr><th>Quest</th><th>'+(reward?'Reward':'Start area')+'</th><th>QP</th><th>Time</th><th>Status</th></tr></thead><tbody>'+arr.map(x=>'<tr data-a="q:'+x.id+'" class="'+(x.id===sel?'chosen':'')+'"><td>'+btn('q:'+x.id,icon(x)+x.name,'name')+'</td><td>'+(reward?x.reward:x.area)+'</td><td>'+x.qp+'</td><td>~'+x.minutes+'m</td><td>'+badge(x)+'</td></tr>').join('')+'</tbody></table></div>'}
+function questRender(){
+document.body.className='v1 scenic';$("#stats").innerHTML='<b>'+q.filter(x=>st(x)===2).length+' / 22</b> completed  &nbsp; • &nbsp; <b>'+points()+'</b> quest points &nbsp; • &nbsp; Journal';
+let a=q.filter(x=>(filter==='All'||filter==='Remaining'&&st(x)!==2||filter===statusNames[st(x)])&&[x.name,x.npc,x.area,x.items,x.reward,req(x)].join(' ').toLowerCase().includes($('#find').value.trim().toLowerCase()));
+if(order==='Difficulty')a.sort((x,y)=>['Novice','Intermediate','Experienced'].indexOf(x.difficulty)-['Novice','Intermediate','Experienced'].indexOf(y.difficulty));if(order==='Release year')a.sort((x,y)=>x.year-y.year);if(order==='Shortest')a.sort((x,y)=>x.minutes-y.minutes);if(order==='A–Z')a.sort((x,y)=>x.name.localeCompare(y.name));
+$('#filters').innerHTML=['All','Remaining','In progress','Completed','Locked'].map(f=>btn('filter:'+f,f,filter===f?'on':'')).join('')+'<select id=order aria-label="Quest order">'+['Journey','Difficulty','Release year','Shortest','A–Z'].map(o=>'<option '+(o===order?'selected':'')+'>'+o+'</option>').join('')+'</select>';$('#order').onchange=e=>{order=e.target.value;render()};
+let current=a.find(x=>x.id===sel)||a[0],out='',rows=a.map(row).join(''),empty='<p class=empty>No matches in this view. '+btn('clear','Clear filters')+'</p>';
+if(a.length){
+let rec=a.find(x=>st(x)===1)||a.find(x=>st(x)===0);
+let intro=rec?btn('q:'+rec.id,icon(rec)+'<span><small>'+(st(rec)===1?'CONTINUE QUEST':'SUGGESTED NEXT')+'</small><strong>'+rec.name+'</strong>'+rec.npc+'<br>'+rec.reward+'</span>','feature'):'';
+let groups=(fn)=>[...new Set(a.map(fn))].map(k=>'<section><h2>'+k+'</h2>'+a.filter(x=>fn(x)===k).map(row).join('')+'</section>').join('');
+switch(v){
+case 1:out='<div class=split><section>'+intro+table(a)+'</section>'+card(current)+'</div>';break;
+case 2:out='<div class=reader><section><h2>Quest list · '+a.length+'</h2>'+rows+'</section>'+card(current)+'</div>';break;
+case 3:out='<div class=grid>'+[...new Set(a.map(x=>x.area))].map(k=>{let b=a.filter(x=>x.area===k);return '<section><div class=crop>'+img(b[0])+'</div><h2>'+k+'</h2>'+b.map(row).join('')+'</section>'}).join('')+'</div>';break;
+case 4:out='<div class=journal>'+a.map(x=>'<section>'+img(x)+'<div>'+badge(x)+'<h2>'+x.name+'</h2>'+x.description+'<p><b>Start</b> · '+x.npc+'</p>'+btn('q:'+x.id,'View entry')+'</div></section>').join('')+'</div>';break;
+case 5:out='<div class=route>'+a.map((x,i)=>'<section><strong>'+(i+1)+'</strong><div>'+row(x)+'<p>'+x.npc+' · ~'+x.minutes+' min</p><p><b>Bring</b> · '+x.items+'</p><p><b>Gain</b> · '+x.reward+'</p></div></section>').join('')+'</div>';break;
+case 6:out=table(a,true);break;
+case 7:out='<div class=field>'+card(current)+'<section><h2>Browse quests</h2>'+rows+'</section></div>';break;
+case 8:out='<div class=supplies>'+a.map(x=>'<section>'+row(x)+'<p>'+x.npc+'</p>'+x.items.split(', ').map((t,i)=>'<label><input type=checkbox data-item="'+x.id+i+'" '+(progress[x.id+i]?'checked':'')+'> '+t+'</label>').join('')+'</section>').join('')+'</div>';break;
+case 9:out='<div class=board>'+groups(x=>statusNames[st(x)])+'</div>';break;
+case 10:let b=a.filter(x=>x.minutes<=time&&(!['All','Remaining'].includes(filter)||st(x)<2));out='<div class=actions>'+[15,30,60].map(n=>btn('time:'+n,'Up to '+n+' min',n===time?'primary':'')).join('')+'</div><div class=grid>'+(b.map(x=>'<section><div class=crop>'+img(x)+'</div>'+row(x)+'<p>'+x.npc+'</p><p>~'+x.minutes+' min · '+x.reward+'</p></section>').join('')||empty)+'</div>';
+}}
+$('#page').innerHTML=out||empty}
+function modal(s){pop.innerHTML=btn('close','✕','close')+s;pop.showModal();pop.scrollTop=0}
+function save(){localStorage['user:'+user.toLowerCase()]=JSON.stringify(progress)}
+document.onchange=e=>{let k=e.target.dataset.item;if(k){progress[k]=e.target.checked;save()}};
+document.onclick=e=>{let t=e.target.closest('[data-a]');if(!t)return;let [act,k,y]=t.dataset.a.split(':');if(act==='close')return pop.close();if(act==='filter')filter=k;if(act==='time')time=+k;if(act==='clear'){filter='All';time=60;$('#find').value=''}if(act==='q'){sel=k;focusQuest(k);if(t.classList.contains('feature')||![1,2,7].includes(v)||innerWidth<=950)modal(card(lookup(k)))}if(act==='set'){progress[k]=+y;markManual(k);focusQuest(k);save();pop.close();sel=+y===1?k:q.find(x=>st(x)===1)?.id||q.find(x=>st(x)===0)?.id||k}render()};

@@ -1,0 +1,21 @@
+/dist/
+
+# Local configuration and credentials
+.openai/
+.codex/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+.npmrc
+
+# Personal backups and local development
+backup*.json
+*.zip
+*.log
+node_modules/
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,80 @@
+#atlasBody,.updates,.plugins,.starter,.seeLesson{overflow-wrap:anywhere}
+#atlasBody,.updates{padding:clamp(12px,2vw,20px)}
+.atlas .worldTabs{margin-bottom:0}
+.atlas .worldTabs+.read{padding:16px}
+#atlasBody .worldDetail{margin:16px auto 0}
+#atlasCount,#feedNote{margin:14px 0 16px}
+#atlasGrid,#results{min-width:0}
+#atlasGrid a,#atlasGrid span,.feedtools>*{min-width:0}
+#atlasNav{margin-bottom:0}
+#atlasNav:empty{margin:0}
+.worldTabs{flex-wrap:wrap}
+.atlas footer{padding:12px 16px}
+.portrait{display:inline-grid;width:42px;height:42px;vertical-align:middle;background:#493f30;color:#f6dfa2;border:1px solid #857552;border-radius:4px;overflow:hidden;flex:none;margin:3px 6px 3px 0;place-items:center}
+.portrait>*{grid-area:1/1}
+.portrait img{background:#493f30;object-fit:contain;max-height:100%;width:100%;height:100%;min-height:0}
+.portrait{grid-template:100% / 100%}
+#atlasGrid .portrait{width:54px;height:54px;margin:0}
+.worldDetail h2 .portrait,.questVoice .portrait{width:74px;height:74px;margin-right:12px}
+.skillName{display:flex;align-items:center;gap:10px;min-width:0;overflow-wrap:anywhere}
+.skillName svg{width:25px;height:25px;flex:none;filter:drop-shadow(0 1px 0 #453b236e)}
+.skillgrid .skill{gap:6px;padding:11px 5px}
+.skillgrid .skill small{font-size:13px}
+.starter{display:block}
+.starter>summary{grid-template-columns:1fr auto;background:#535b38;color:#fff4d6;font:700 19px/1.35 lora,Georgia,serif;padding:14px 16px}
+.starter>summary:hover,.starter[open]>summary{background:#414b2b}
+.starter>summary:after{border-color:#fff4d6}
+.starter[open]>summary:after{transform:rotate(225deg);margin:5px 3px 0 5px}
+.pluginRow{padding:12px 0;border-top:1px solid var(--line)}
+.pluginRow p{margin:5px 0 0}
+.plugins li{margin:8px 0}
+.plugins ol{padding-left:22px}
+a.inlineItem{color:var(--link);font-weight:600;text-decoration:underline;text-underline-offset:3px;text-decoration-color:#b9a376}
+a.inlineItem:hover{text-decoration-color:currentColor}
+#language{display:flex;align-items:stretch;border:1px solid #9a8b67;border-radius:4px;overflow:hidden;flex:none}
+#language button{border:0;background:#39301f;color:#f7ecd9;padding:7px 10px;font-weight:bold;font-size:14px;border-radius:0;min-height:37px}
+#language [aria-pressed=true]{color:#352712;background:#ffdc95}
+#language button:focus-visible{outline:2px solid white;outline-offset:-3px}
+#language button:hover{box-shadow:inset 0 -3px #be8930}
+#user{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:175px}
+header .wrap{gap:12px}
+header #find{min-width:0}
+html[lang=de] :is(#page,#trail,.navdrop>div,#pop){overflow-wrap:anywhere}
+html[lang=de] .skillgrid{grid-template-columns:repeat(auto-fit,minmax(min(100%,274px),1fr))}
+html[lang=de] .skillbook a{font-size:13px}
+html[lang=de] .skillbook a span{min-width:0}
+html[lang=de] .portal.read{grid-template-columns:minmax(210px,26%) minmax(0,1fr)}
+@media(max-width:800px){
+ html[lang=de] .portal.read{grid-template-columns:minmax(0,1fr)}
+ .atlas .worldTabs+.read{padding:12px}
+ header .wrap{gap:7px}
+}
+@media(max-width:680px){
+ #language{margin-left:auto}
+ #language button{padding:7px 8px}
+ header #user{margin-left:0;max-width:30%}
+ #tabs{flex-wrap:wrap}
+ html[lang=de] #tabs>*{font-size:13px}
+ .starter>summary{font-size:17px;padding:12px}
+ .feedtools{gap:10px}
+ .feedtools select{flex:auto}
+ #sourceLink{margin-left:auto}
+ .feedrow{padding:13px}
+}
+@media(max-width:395px){
+ header .brand{font-size:18px}
+ header .wrap{gap:5px}
+ #language button{padding:6px}
+ header #user{font-size:13px;padding:6px}
+}
+html[lang=en] .languageNote{display:none}
+.languageNote{margin:8px auto;max-width:70ch}
+html[lang=de] .worldTabs a{word-break:normal;overflow-wrap:normal;hyphens:auto}
+html[lang=de] .skillbook a span+span{font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:550px){
+ html[lang=de] .worldTabs a{padding:10px 5px;flex:auto;font-size:15px}
+ html[lang=de] .skillbook a{gap:2px;padding:4px 3px}
+ html[lang=de] .worldTabs a:first-child{max-width:45%}
+ .skillgrid .skillName{gap:7px}
+}
+@media(max-width:430px){.skillgrid{grid-template-columns:1fr}.feedtools select{width:100%}}
