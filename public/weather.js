@@ -1,5 +1,6 @@
 // One persistent switch and one weather layer for the whole handbook.
 const bannerArt={
+ krilliscape:[1,'M5 10 16 6l10 4 11-4v26l-11 4-10-4-11 4Z M16 6v26M26 10v26M29 15l5 5m-5 0 5-5M9 26l3-3m7-3 3-2'],
  home:[1,'M5 38V12h7v6h6V8h6v10h6v-6h7v26H25V27a4 4 0 0 0-8 0v11Z M21 8V3h9l-3 3 3 2Z'],
  lands:[3,'M21 2l4 14 15 5-15 4-4 15-4-15-15-4 15-5Z M21 2v19l4-5M21 40V21l-4 4M2 21h19l-4-5M40 21H21l4 4'],
  skills:[7,'M21 3l5 12 13 1-10 9 3 13-11-7-11 7 3-13-10-9 13-1Z'],

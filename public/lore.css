@@ -1,0 +1,43 @@
+.loreSection,.loreMechanicBody{padding:1rem 1.15rem;line-height:1.55}.loreSection{border:1px solid #c9c1a8;background:var(--paper,#f6f2e7);margin:1rem 0;border-radius:4px}.loreSection h3,.loreMechanicBody h3{margin:0 0 .45rem;font-size:1.18rem}.loreSection h4,.loreChapterBody h4{margin:.75rem 0 .3rem;font-size:1rem;color:#575c3d}.loreSection p,.loreMechanicBody p{margin:.5rem 0 .8rem}.loreSectionHead{display:flex;align-items:center;justify-content:space-between;gap:.75rem;flex-wrap:wrap;margin:0 0 .5rem;background:none!important;color:inherit!important;padding:0!important;position:static!important}.loreSectionHead h3{margin:0}.loreSectionHead span,.loreHelp,.loreSource,.loreNotice{font-size:.875rem;color:#686451}.loreChapter{border:1px solid #c6bda2;margin:.55rem 0;border-radius:4px;overflow:hidden}.loreChapter summary{cursor:pointer;list-style:none;padding:.75rem .85rem;display:grid;grid-template-columns:1.3rem 1fr auto;align-items:center;gap:.5rem;background:#ded9cc;color:#544f43;font-weight:650}.loreChapter summary::-webkit-details-marker{display:none}.loreChapter.unsealed summary{background:#e2e8d4;color:#41572c}.loreChapter summary small{font-weight:500;white-space:nowrap}.loreChapterName{min-width:0;overflow-wrap:anywhere}.loreChapterBody,.loreLockedText,.loreChapterAction{padding:.75rem 1rem;margin:0!important}.loreChapterBody{border-top:1px solid #c9c1a8}.loreChapterBody h4:first-child{margin-top:0}.loreChapterAction{border-top:1px solid #ded5c0;background:#f2ecdd}.loreRefs{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;font-size:.9rem;margin:.5rem 0}.loreNotice{border-left:3px solid #a48b56;padding:.5rem .75rem;margin:.5rem 0;background:#f2ebd6}.loreGallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem;margin:1rem 0}.loreFigure{margin:.75rem 0;background:#e8e1ce;border:1px solid #c9c1a8;padding:.5rem;overflow:hidden;border-radius:4px}.loreFigure img{display:block;width:100%;height:auto;max-height:440px;object-fit:contain;background:#302d27}.loreFigure figcaption{font-size:.83rem;padding:.45rem 0;color:#575143;line-height:1.45}.loreUpcoming{margin:1rem 0;padding:1rem;border:1px solid #b5a278;background:#f0e8d4}.loreLive,.loreFuture{display:inline-block;font-size:.82rem;font-weight:700;padding:.2rem .55rem;border-radius:3px;margin-bottom:.6rem}.loreLive{background:#e4ead5;color:#3d562d}.loreFuture{background:#e6d6a9;color:#6b5123}.loreTravel{margin:1rem 0;padding:.65rem;border:1px solid #c9c1a8}.loreMechanicBody ol{padding-left:1.35rem}.loreMechanicBody li{margin:.4rem 0}.loreMechanicBody .loreRefs a{overflow-wrap:anywhere}.loreChapter summary:focus-visible{outline:2px solid #995b24;outline-offset:-2px}@media(max-width:600px){.loreSection,.loreMechanicBody{padding:.75rem}.loreGallery{grid-template-columns:1fr}.loreChapter summary{grid-template-columns:1.25rem 1fr;gap:.35rem}.loreChapter summary small{grid-column:2}.loreChapterBody,.loreLockedText,.loreChapterAction{padding:.65rem}.loreFigure img{max-height:340px}}
+
+
+/* Skill reading panels: spacious cards and a quiet parchment palette. */
+.guidebook .volume>summary,.guidebook .starter>summary {
+ background:#e9dfc7;
+ color:#443621;
+ border-radius:3px;
+ cursor:pointer;
+}
+.guidebook .volume>summary:hover,.guidebook .starter>summary:hover {
+ background:#e3d6b8;
+}
+.guidebook .volume[open]>summary,.guidebook .starter[open]>summary {
+ background:#dfd3b8;
+ color:#443621;
+ border-bottom:1px solid #c9bda1;
+ border-radius:3px 3px 0 0;
+}
+.guidebook .starter>summary:after {border-color:#735734}
+.guidebook .volume>summary:focus-visible,.guidebook .starter>summary:focus-visible {
+ outline:2px solid #996b3d;outline-offset:-3px;
+}
+.loreMechanicBody .loreSkillEntry {
+ padding:14px 16px;
+ margin:0 0 14px;
+ border:1px solid var(--line,#c9c1a8);
+ border-radius:3px;
+ background:var(--panel,#f6f2e7);
+}
+.loreMechanicBody .loreSkillEntry>h3 {margin:0 0 .45rem}
+.loreMechanicBody .loreSkillEntry>p {margin:.45rem 0 0}
+@media(max-width:600px){
+ .loreMechanicBody .loreSkillEntry{padding:12px;margin-bottom:12px}
+}
+
+.npcProse{line-height:1.65}
+.npcProse>p{margin:.65rem 0 1rem}
+.npcProse>p:last-child{margin-bottom:0}
+.npcHistory .loreChapterBody{padding:1rem 1.15rem}
+.npcHistory .loreChapterBody>p:first-child{margin-top:0}
+.npcProse a{overflow-wrap:anywhere}
+@media(max-width:600px){.npcHistory .loreChapterBody{padding:.8rem .85rem}}

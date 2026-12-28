@@ -2,12 +2,78 @@ import vm from 'node:vm'
 import fs from 'node:fs'
 import assert from 'node:assert/strict'
 let els={},document={querySelector:s=>s==="#ulist"?null:els[s]??={}}
-vm.runInNewContext(['data','guides','lab','journey','api-config','trail','routes','catalog','sprites','unlocks','updates','atlas','guide-data','intros','voices','season','expansion','media','field','tutorials','collections-data','collections','portal'].map(n=>fs.readFileSync('public/'+n+'.js','utf8').split('window.onhashchange=')[0]).join('\n;\n')+`
+vm.runInNewContext(['api-config','data','guides','lab','journey','trail','routes','catalog','sprites','unlocks','updates','atlas','guide-data','intros','voices','season','expansion','media','field','tutorials','collections-data','collections','lore-data','npc-lore','lore','portal'].map(n=>fs.readFileSync('public/'+n+'.js','utf8').split('window.onhashchange=')[0]).join('\n;\n')+`
 assert.equal(companions.length,83)
 assert.equal(feats.length,1147)
 assert.equal(new Set(collectionIndex().map(z=>z[0])).size,1232)
 for(const z of companions){assert(z[5] && z[6]);for(const q of z[8])assert(byQuest.has(norm(q)),q); for(const ext of [".png",".webp"])assert(faceExists("pets/"+z[0]+ext));assert(showPet(z).includes("How to obtain"))}
 for(const z of feats){assert(z[4] && z[6] && featTiers[z[2]],z[0]);assert(showFeat(z).includes("How to complete"));for(const q of z[7])assert(byQuest.has(norm(q)),q)}
+assert.equal(Object.keys(worldLore.quest).length,192)
+assert.equal(Object.keys(worldLore.skills).length,24)
+assert(fullRoute.every(q=>worldLore.quest[q.name]?.length>60))
+assert(skills.every(([n])=>worldLore.skills[n][0].length>=4))
+const zanik=peopleRows.find(r=>r[0]==='Zanik')
+atlasState.lands=landsRows;atlasState.npcs=peopleRows;atlasState.starts={}
+const originalProgress=progress
+progress={}
+const sealed=expandedNPC(zanik)
+assert(sealed.includes('Locked') && !sealed.includes('drilling machine') && !sealed.includes('The wider story'))
+progress={[byQuest.get(norm('Death to the Dorgeshuun')).id]:2}
+const unsealed=expandedNPC(zanik)
+assert(unsealed.includes('Unlocked') && unsealed.includes('drilling machine'))
+assert(!unsealed.includes('tied to the railway line'))
+// All biographies have a source revision; the Effigy secret requires both quests.
+assert.equal(Object.keys(npcChronicles).length,peopleRows.length)
+assert(peopleRows.every(row=>npcChronicles[row[0]]?.source[1]>0))
+const effigy=peopleRows.find(row=>row[0]==='Effigy')
+progress={}
+assert(expandedNPC(effigy).includes('life essence')&&!expandedNPC(effigy).includes('frightens the three'))
+progress={[byQuest.get(norm('Tower of Life')).id]:2}
+let tower=expandedNPC(effigy)
+assert(tower.includes('Homunculus')&&tower.includes('frightens the three')&&!tower.includes('converted into a museum'))
+progress={...progress,[byQuest.get(norm('Making History')).id]:2}
+assert(expandedNPC(effigy).includes('converted into a museum'))
+assert(expandedNPC(effigy).includes('npcs/Homunculus'))
+assert(!expandedNPC(effigy).includes('The wider story'))
+// Render every profile with permanent quest chapters unlocked, including
+// source names containing apostrophes, punctuation and Unicode.
+progress=Object.fromEntries(fullRoute.map(q=>[q.id,2]))
+for(const row of peopleRows){
+ const rendered=expandedNPC(row)
+ assert(rendered.includes('OSRS Wiki contributors'),row[0])
+ assert(!rendered.includes('undefined'),row[0])
+ assert(!rendered.includes('The wider story'),row[0])
+}
+
+progress=originalProgress
+assert(expandedLand(landsRows.find(r=>r[0]==='Lumbridge')).includes('History and identity'))
+assert(skillLorePanel('Sailing').includes('January 2027') && skillLorePanel('Sailing').includes('Diving apparatus'))
+// Every skill and each new Sailing panel is initially collapsed.
+for (const [name] of skills){
+ const html=training(skills.find(s=>s[0]===name))
+ assert(!/<details[^>]*\bopen(?:\s|=|>)/i.test(skillLorePanel(name)),name+' lore opens by default')
+ assert(!/<details[^>]*\bopen(?:\s|=|>)/i.test(fieldNotes(name)),name+' tips open by default')
+ assert(html.includes('class="volume skillLore"'))
+}
+assert(!/<details[^>]*\bopen(?:\s|=|>)/i.test(sailingExtras()))
+// Preserve a search during same-section navigation, clear it on exit.
+resetAtlasSearch('npcs')
+atlasFilters.npcs={term:'Zanik',filter:'With unlocked lore',p:3}
+resetAtlasSearch('npcs')
+assert.equal(atlasFilters.npcs.term,'Zanik')
+resetAtlasSearch('skills')
+assert.equal(atlasFilters.npcs.term,'')
+assert.equal(atlasFilters.npcs.p,0)
+assert.equal(atlasFilters.npcs.filter,'With unlocked lore')
+resetAtlasSearch('npcs')
+assert.equal(atlasFilters.npcs.term,'')
+resetAtlasSearch('lands')
+atlasFilters.lands={term:'Lumbridge',filter:'',p:2}
+resetAtlasSearch('items')
+assert.equal(atlasFilters.lands.term,'')
+assert.equal(atlasFilters.lands.p,0)
+resetAtlasSearch('home')
+
 assert.equal(questData.length,192)
 assert.equal(fullRoute.length,192)
 assert.equal(new Set(fullRoute.map(x=>x.description)).size,192)
@@ -76,7 +142,7 @@ $('#readLevel').value=50;$('#readLevel').validity={valid:true};$('#rangeFilter')
 setupGuide(n);assert(!$('#methods').innerHTML.includes('undefined'),n)
 }
 console.log({tests,count})
-`,{console,assert,isGerman:false,germanLabels:{},itemWords:{},faceExists:p=>fs.existsSync('public/'+p),document,localStorage:{},location:{hash:''}})
+`,{console,assert,peopleRows:JSON.parse(fs.readFileSync('public/people.json')),landsRows:JSON.parse(fs.readFileSync('public/lands.json')),isGerman:false,germanLabels:{},itemWords:{},faceExists:p=>fs.existsSync('public/'+p),document,localStorage:{},location:{hash:''}})
 const json=name=>JSON.parse(fs.readFileSync('public/'+name+'.json'))
 const people=json('people'),goods=json('goods'),lands=json('lands'),starts=json('starts')
 assert.equal(new Set(goods.map(a=>a[0])).size,goods.length)

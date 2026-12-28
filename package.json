@@ -1,0 +1,8 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node start.mjs",
+    "test": "node check.mjs && node check-relic.mjs && node check-rs3.mjs && node check-handbook.mjs && node check-player.mjs"
+  }
+}

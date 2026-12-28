@@ -4,7 +4,7 @@ function handbookNav(k){
  return '<details class="navdrop"><summary class="'+(active?'active':'')+'">'+title+'</summary><div>'+entries.map(([path,t])=>anchor(path,t,location.hash==='#'+path?'active':'')).join('')+'</div></details>'
  }
  const tab=key=>anchor(key,cats[key][0],k===key?'active':'')
- return tab('home')+menu('Play',[['skills','Skill guides'],['achievements','Achievements'],['quests','Quest journey'],['quests/all','Quest directory'],['skills/Magic','Spellbooks'],['skills/Prayer','Prayers']])+menu('Guides',['novice','combat','dungeons','raids','travel','money'].map(key=>[key,cats[key][0]]))+menu('World',[['lands','Lands'],['npcs','NPCs'],['items','Items'],['pets','Pets']])+tab('news')+tab('polls')
+ return tab('home')+menu('Play',[['krilliscape','Krilliscape'],['skills','Skill guides'],['achievements','Achievements'],['quests','Quest journey'],['quests/all','Quest directory'],['skills/Magic','Spellbooks'],['skills/Prayer','Prayers']])+menu('Guides',['novice','combat','dungeons','raids','travel','money'].map(key=>[key,cats[key][0]]))+menu('World',[['lands','Lands'],['npcs','NPCs'],['items','Items'],['pets','Pets']])+tab('news')+tab('polls')
 }
 function wireNav(){
  const nav=$('#tabs')

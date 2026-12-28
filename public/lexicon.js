@@ -1,4 +1,5 @@
 const germanUI={
+ "The rarer your answer, the farther you run.":"Je seltener deine Antwort, desto weiter läufst du.",
  "Home": "Start",
  "Play": "Spiel",
  "Skill guides": "Fertigkeiten",

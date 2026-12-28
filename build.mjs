@@ -1,7 +1,7 @@
 import fs from 'node:fs'
 const assets={},types={svg:'image/svg+xml',json:'application/json',webp:'image/webp',js:'text/javascript; charset=utf-8',html:'text/html; charset=utf-8',css:'text/css; charset=utf-8',png:'image/png',ttf:'font/ttf',txt:'text/plain'}
 for(const file of fs.readdirSync('public',{recursive:true})){
- if(file==='portraits.json'||!fs.statSync('public/'+file).isFile()||/^(backdrop|hill|world|lato|ibm|inter|pixel)/.test(file))continue
+ if(file==='portraits.json'||!fs.statSync('public/'+file).isFile())continue
  assets[file]=[types[file.split('.').pop()],fs.readFileSync('public/'+file).toString(/\.(js|html|json|css|svg|txt)$/.test(file)?'utf8':'base64')]
 }
 fs.mkdirSync('dist/server',{recursive:true});fs.mkdirSync('dist/.openai',{recursive:true})

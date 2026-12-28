@@ -1,0 +1,2148 @@
+{
+ "Attack": {
+  "free": 120,
+  "bring": "A bronze sword and melee armour, cooked food and an emergency teleport.",
+  "lore": "Lumbridge’s militia trains with ordinary steel. A better blade raises your potential damage, but you need Attack to wield it.",
+  "steps": [
+   "Choose Attack under melee XP in combat settings.",
+   "Equip your sword, turn on Revolution and put available basic melee abilities on the highlighted part of the action bar.",
+   "Click a goblin and let the bar cycle.",
+   "Watch the XP drop after your first kill. Check the combat XP settings if the wrong skill gains experience."
+  ],
+  "tips": [
+   "An off-hand weapon adds damage. A shield gives access to defensive options.",
+   "Upgrade your weapon before buying a full armour set if you rarely need food.",
+   "Check the accuracy indicator before committing to a long trip. Low accuracy reduces damage and makes every kill take longer."
+  ],
+  "routes": [
+   [
+    1,
+    9,
+    "Goblins",
+    "Lumbridge",
+    false,
+    "Cross the bridge east of the castle and fight individual goblins. Collect coins and bones."
+   ],
+   [
+    10,
+    19,
+    "Cows",
+    "East Lumbridge",
+    false,
+    "Equip an iron weapon. Walk north along the east riverbank to the fenced field. Keep hides for Crafting."
+   ],
+   [
+    20,
+    34,
+    "Minotaurs",
+    "Stronghold of Security",
+    false,
+    "Climb down the hole in Gunnarsgrunn (Barbarian Village). Pass the first security doors and fight one minotaur at a time near the exit."
+   ],
+   [
+    35,
+    49,
+    "Hill giants",
+    "Edgeville Dungeon",
+    false,
+    "Take the ladder in the ruined building south of Edgeville bank and follow the passage south. Collect big bones for Prayer. Take a brass key for the shed shortcut next time."
+   ],
+   [
+    50,
+    69,
+    "Moss giants",
+    "Varrock Sewers",
+    false,
+    "Enter through the manhole east of the palace. Bring a slash weapon to clear webs and take food. Retreat to the passage between kills."
+   ],
+   [
+    70,
+    120,
+    "Ice warriors and ice giants",
+    "Asgarnian Ice Dungeon",
+    false,
+    "Enter the cave south of Port Sarim near Thurgo. Follow the tunnels to the ice. Test your food use on single warriors before drawing several enemies."
+   ],
+   [
+    80,
+    120,
+    "Abyssal demons",
+    "Slayer Tower",
+    true,
+    "Requires 85 Slayer. Ascend the tower north-west of Canifis. Start with one demon and use area abilities only when you can handle the extra damage."
+   ],
+   [
+    80,
+    120,
+    "Vyrelords and vyreladies",
+    "Darkmeyer",
+    true,
+    "Complete River of Blood. Switch the Sunspear to melee and practise near the bank before drawing several vyres. The weapon cremates them automatically, adding Prayer and Firemaking XP. Watch life points and keep an exit ready."
+   ]
+  ],
+  "sources": [
+   "Attack",
+   "Free-to-play_Melee_training",
+   "Pay-to-play_Melee_training"
+  ]
+ },
+ "Strength": {
+  "free": 120,
+  "bring": "A two-handed sword or paired melee weapons, cooked food and an emergency teleport.",
+  "lore": "Strength gives each melee hit more force. Even the strongest Fremennik warrior still needs the Attack level to wield a better weapon.",
+  "steps": [
+   "Choose Strength for melee XP.",
+   "Equip a melee weapon and attack a chicken on the farm north-east of Lumbridge.",
+   "Put a basic attack on Revolution. Use an adrenaline spender when its icon lights up.",
+   "Watch the XP drop after your first kill. Check the combat XP settings if the wrong skill gains experience."
+  ],
+  "tips": [
+   "Split XP with Attack when the next weapon tier is close.",
+   "Use a two-handed weapon and an area attack when several weak enemies gather.",
+   "Check the accuracy indicator before committing to a long trip. Low accuracy reduces damage and makes every kill take longer."
+  ],
+  "routes": [
+   [
+    1,
+    9,
+    "Chickens",
+    "Lumbridge farms",
+    false,
+    "Use the fenced yard across from the cow field. Pick up feathers to sell or save for Fishing."
+   ],
+   [
+    10,
+    19,
+    "Trolls",
+    "Burthorpe Troll Cave",
+    false,
+    "Enter north of town. Focus on a single troll chucker, then move toward groups as your damage improves."
+   ],
+   [
+    20,
+    34,
+    "Minotaurs",
+    "Stronghold of Security",
+    false,
+    "Climb down the hole in Gunnarsgrunn (Barbarian Village). Pass the first security doors and fight one minotaur at a time near the exit."
+   ],
+   [
+    35,
+    49,
+    "Hill giants",
+    "Edgeville Dungeon",
+    false,
+    "Take the ladder in the ruined building south of Edgeville bank and follow the passage south. Collect big bones for Prayer. Take a brass key for the shed shortcut next time."
+   ],
+   [
+    50,
+    69,
+    "Moss giants",
+    "Varrock Sewers",
+    false,
+    "Enter through the manhole east of the palace. Bring a slash weapon to clear webs and take food. Retreat to the passage between kills."
+   ],
+   [
+    70,
+    120,
+    "Ice warriors and ice giants",
+    "Asgarnian Ice Dungeon",
+    false,
+    "Enter the cave south of Port Sarim near Thurgo. Follow the tunnels to the ice. Test your food use on single warriors before drawing several enemies."
+   ],
+   [
+    80,
+    120,
+    "Abyssal demons",
+    "Slayer Tower",
+    true,
+    "Requires 85 Slayer. Ascend the tower north-west of Canifis. Start with one demon and use area abilities only when you can handle the extra damage."
+   ],
+   [
+    80,
+    120,
+    "Vyrelords and vyreladies",
+    "Darkmeyer",
+    true,
+    "Complete River of Blood. Switch the Sunspear to melee and practise near the bank before drawing several vyres. The weapon cremates them automatically, adding Prayer and Firemaking XP. Watch life points and keep an exit ready."
+   ]
+  ],
+  "sources": [
+   "Strength",
+   "Free-to-play_Melee_training",
+   "Pay-to-play_Melee_training"
+  ]
+ },
+ "Defence": {
+  "free": 99,
+  "bring": "A weapon, matching armour and a shield for defensive abilities, cooked food and an emergency teleport.",
+  "lore": "Defence unlocks armour and helps attacks miss you. Armour rating and damage reduction protect you in different ways. A hit that lands can still hurt.",
+  "steps": [
+   "Open combat XP settings. Select Defence under the style you actually use.",
+   "Equip matching armour. For example, wear bronze with a sword.",
+   "Fight one chicken and watch both your life points and your ability bar.",
+   "Watch the XP drop after your first kill. Check the combat XP settings if the wrong skill gains experience."
+  ],
+  "tips": [
+   "A shield in your pack can be equipped for defensive abilities. Swap back to your off-hand weapon for damage.",
+   "Try iron armour at 10 and steel at 20. Mixing melee armour with Magic can hurt accuracy.",
+   "Check the accuracy indicator before committing to a long trip. Low accuracy reduces damage and makes every kill take longer."
+  ],
+  "routes": [
+   [
+    1,
+    9,
+    "Chickens",
+    "Lumbridge farms",
+    false,
+    "Close the gate, select one chicken and test how much damage you take. Keep the feathers."
+   ],
+   [
+    10,
+    19,
+    "Cow calves",
+    "East Lumbridge",
+    false,
+    "Start with calves by the gate. Switch to adult cows when you can clear a group without eating."
+   ],
+   [
+    20,
+    34,
+    "Minotaurs",
+    "Stronghold of Security",
+    false,
+    "Climb down the hole in Gunnarsgrunn (Barbarian Village). Pass the first security doors and fight one minotaur at a time near the exit."
+   ],
+   [
+    35,
+    49,
+    "Hill giants",
+    "Edgeville Dungeon",
+    false,
+    "Take the ladder in the ruined building south of Edgeville bank and follow the passage south. Collect big bones for Prayer. Take a brass key for the shed shortcut next time."
+   ],
+   [
+    50,
+    69,
+    "Moss giants",
+    "Varrock Sewers",
+    false,
+    "Enter through the manhole east of the palace. Bring a slash weapon to clear webs and take food. Retreat to the passage between kills."
+   ],
+   [
+    70,
+    99,
+    "Ice warriors and ice giants",
+    "Asgarnian Ice Dungeon",
+    false,
+    "Enter the cave south of Port Sarim near Thurgo. Follow the tunnels to the ice. Test your food use on single warriors before drawing several enemies."
+   ],
+   [
+    80,
+    99,
+    "Abyssal demons",
+    "Slayer Tower",
+    true,
+    "Requires 85 Slayer. Ascend the tower north-west of Canifis. Start with one demon and use area abilities only when you can handle the extra damage."
+   ],
+   [
+    80,
+    99,
+    "Vyrelords and vyreladies",
+    "Darkmeyer",
+    true,
+    "Complete River of Blood. Switch the Sunspear to melee and practise near the bank before drawing several vyres. The weapon cremates them automatically, adding Prayer and Firemaking XP. Watch life points and keep an exit ready."
+   ]
+  ],
+  "sources": [
+   "Defence",
+   "Free-to-play_Defence_training",
+   "Defence_training"
+  ]
+ },
+ "Constitution": {
+  "free": 99,
+  "bring": "Your usual combat equipment, cooked food and an emergency teleport.",
+  "lore": "Constitution measures your ability to endure injuries. Your starting level is 10. Normal combat also awards Constitution XP, even when your main goal is another skill.",
+  "steps": [
+   "Check your maximum life points next to the heart.",
+   "Defeat a cow using your strongest style. Compare your Constitution XP before and after the fight.",
+   "Put food on an action bar slot and try its key while injured.",
+   "Watch the XP drop after your first kill. Check the combat XP settings if the wrong skill gains experience."
+  ],
+  "tips": [
+   "Some armour adds temporary maximum life points. Check the difference when you change sets.",
+   "Rotate combat styles to train several skills while building the same pool of health.",
+   "Check the accuracy indicator before committing to a long trip. Low accuracy reduces damage and makes every kill take longer."
+  ],
+  "routes": [
+   [
+    10,
+    19,
+    "Cows",
+    "Burthorpe",
+    false,
+    "Use the field west of town. Bank hides and cook the beef between short trips."
+   ],
+   [
+    20,
+    34,
+    "Minotaurs",
+    "Stronghold of Security",
+    false,
+    "Climb down the hole in Gunnarsgrunn (Barbarian Village). Pass the first security doors and fight one minotaur at a time near the exit."
+   ],
+   [
+    35,
+    49,
+    "Hill giants",
+    "Edgeville Dungeon",
+    false,
+    "Take the ladder in the ruined building south of Edgeville bank and follow the passage south. Collect big bones for Prayer. Take a brass key for the shed shortcut next time."
+   ],
+   [
+    50,
+    69,
+    "Moss giants",
+    "Varrock Sewers",
+    false,
+    "Enter through the manhole east of the palace. Bring a slash weapon to clear webs and take food. Retreat to the passage between kills."
+   ],
+   [
+    70,
+    99,
+    "Ice warriors and ice giants",
+    "Asgarnian Ice Dungeon",
+    false,
+    "Enter the cave south of Port Sarim near Thurgo. Follow the tunnels to the ice. Test your food use on single warriors before drawing several enemies."
+   ],
+   [
+    80,
+    99,
+    "Abyssal demons",
+    "Slayer Tower",
+    true,
+    "Requires 85 Slayer. Ascend the tower north-west of Canifis. Start with one demon and use area abilities only when you can handle the extra damage."
+   ],
+   [
+    80,
+    99,
+    "Vyrelords and vyreladies",
+    "Darkmeyer",
+    true,
+    "Complete River of Blood. Switch the Sunspear to melee and practise near the bank before drawing several vyres. The weapon cremates them automatically, adding Prayer and Firemaking XP. Watch life points and keep an exit ready."
+   ]
+  ],
+  "sources": [
+   "Constitution",
+   "Free-to-play_Constitution_training",
+   "Pay-to-play_Constitution_training"
+  ]
+ },
+ "Ranged": {
+  "free": 120,
+  "bring": "A shortbow, compatible arrows and leather armour, cooked food and an emergency teleport.",
+  "lore": "Archers can hit an enemy before it reaches them. A bow’s tier and the ammunition it fires both matter. The lower tier can limit your damage.",
+  "steps": [
+   "Equip your bow and arrows. Select Ranged XP.",
+   "Stand several squares away and click a calf. Watch whether it can reach you.",
+   "Try a stronger attack when the adrenaline bar fills.",
+   "Watch the XP drop after your first kill. Check the combat XP settings if the wrong skill gains experience."
+  ],
+  "tips": [
+   "Recover arrows from the ground between kills.",
+   "A fence can stop a melee enemy. If your character runs around it, try a clearer line of sight.",
+   "Check the accuracy indicator before committing to a long trip. Low accuracy reduces damage and makes every kill take longer."
+  ],
+  "routes": [
+   [
+    1,
+    9,
+    "Cow calves",
+    "East Lumbridge",
+    false,
+    "Fire through the fence and stay outside the pen if you take too much damage."
+   ],
+   [
+    10,
+    19,
+    "Troll brutes",
+    "Burthorpe Troll Cave",
+    false,
+    "Attack from the doorway. Step back between targets and keep your route out clear."
+   ],
+   [
+    20,
+    34,
+    "Minotaurs",
+    "Stronghold of Security",
+    false,
+    "Climb down the hole in Gunnarsgrunn (Barbarian Village). Pass the first security doors and fight one minotaur at a time near the exit."
+   ],
+   [
+    35,
+    49,
+    "Hill giants",
+    "Edgeville Dungeon",
+    false,
+    "Take the ladder in the ruined building south of Edgeville bank and follow the passage south. Collect big bones for Prayer. Take a brass key for the shed shortcut next time."
+   ],
+   [
+    50,
+    69,
+    "Moss giants",
+    "Varrock Sewers",
+    false,
+    "Enter through the manhole east of the palace. Bring a slash weapon to clear webs and take food. Retreat to the passage between kills."
+   ],
+   [
+    50,
+    120,
+    "Bloodveld",
+    "Slayer Tower",
+    true,
+    "Requires 50 Slayer. Climb one floor above ground and enter the south-west wing. Attack across open space and keep grimy herbs to use in Herblore."
+   ],
+   [
+    70,
+    120,
+    "Ice warriors and ice giants",
+    "Asgarnian Ice Dungeon",
+    false,
+    "Enter the cave south of Port Sarim near Thurgo. Follow the tunnels to the ice. Test your food use on single warriors before drawing several enemies."
+   ],
+   [
+    80,
+    120,
+    "Abyssal demons",
+    "Slayer Tower",
+    true,
+    "Requires 85 Slayer. Ascend the tower north-west of Canifis. Start with one demon and use area abilities only when you can handle the extra damage."
+   ],
+   [
+    80,
+    120,
+    "Vyrelords and vyreladies",
+    "Darkmeyer",
+    true,
+    "Complete River of Blood. Switch the Sunspear to ranged and practise near the bank before drawing several vyres. The weapon cremates them automatically, adding Prayer and Firemaking XP. Watch life points and keep an exit ready."
+   ]
+  ],
+  "sources": [
+   "Ranged",
+   "Free-to-play_Ranged_training",
+   "Pay-to-play_Ranged_training"
+  ]
+ },
+ "Magic": {
+  "free": 120,
+  "bring": "A staff, air runes and wizard robes, cooked food and an emergency teleport.",
+  "lore": "The Wizards’ Tower studies how runes channel magic. Your chosen combat spell powers magic attacks. Teleports and enchantments have separate costs.",
+  "steps": [
+   "Equip the staff and open the standard spellbook below.",
+   "Set Air Strike to autocast in game. Choose Magic XP and add basic magic abilities to Revolution.",
+   "Target a goblin. Check your rune supply after several casts.",
+   "Watch the XP drop after your first kill. Check the combat XP settings if the wrong skill gains experience."
+  ],
+  "tips": [
+   "An elemental staff can supply the corresponding rune.",
+   "Learn Varrock Teleport at 25. Save the law rune for travelling home.",
+   "Check the accuracy indicator before committing to a long trip. Low accuracy reduces damage and makes every kill take longer."
+  ],
+  "routes": [
+   [
+    1,
+    9,
+    "Air Strike",
+    "Lumbridge bridge",
+    false,
+    "Attack goblins from the far side of the fence. Check your spell selection after changing weapons."
+   ],
+   [
+    10,
+    19,
+    "Troll brutes",
+    "Burthorpe Troll Cave",
+    false,
+    "Equip improved robes and cast from a distance. Open the Magic ability book at 19 to try Dragon Breath."
+   ],
+   [
+    20,
+    34,
+    "Minotaurs",
+    "Stronghold of Security",
+    false,
+    "Climb down the hole in Gunnarsgrunn (Barbarian Village). Pass the first security doors and fight one minotaur at a time near the exit."
+   ],
+   [
+    35,
+    49,
+    "Hill giants",
+    "Edgeville Dungeon",
+    false,
+    "Take the ladder in the ruined building south of Edgeville bank and follow the passage south. Collect big bones for Prayer. Take a brass key for the shed shortcut next time."
+   ],
+   [
+    50,
+    69,
+    "Moss giants",
+    "Varrock Sewers",
+    false,
+    "Enter through the manhole east of the palace. Bring a slash weapon to clear webs and take food. Retreat to the passage between kills."
+   ],
+   [
+    50,
+    120,
+    "Bloodveld",
+    "Slayer Tower",
+    true,
+    "Requires 50 Slayer. Climb one floor above ground and enter the south-west wing. Attack across open space and keep grimy herbs to use in Herblore."
+   ],
+   [
+    55,
+    120,
+    "High Level Alchemy",
+    "Grand Exchange",
+    false,
+    "Equip a fire staff and bring nature runes. Compare a cheap item’s alchemy value against its price plus a rune. Cast on one expendable item first. The spell permanently converts it to coins."
+   ],
+   [
+    70,
+    120,
+    "Ice warriors and ice giants",
+    "Asgarnian Ice Dungeon",
+    false,
+    "Enter the cave south of Port Sarim near Thurgo. Follow the tunnels to the ice. Test your food use on single warriors before drawing several enemies."
+   ],
+   [
+    80,
+    120,
+    "Abyssal demons",
+    "Slayer Tower",
+    true,
+    "Requires 85 Slayer. Ascend the tower north-west of Canifis. Start with one demon and use area abilities only when you can handle the extra damage."
+   ],
+   [
+    80,
+    120,
+    "Vyrelords and vyreladies",
+    "Darkmeyer",
+    true,
+    "Complete River of Blood. Switch the Sunspear to magic and practise near the bank before drawing several vyres. The weapon cremates them automatically, adding Prayer and Firemaking XP. Watch life points and keep an exit ready."
+   ]
+  ],
+  "sources": [
+   "Magic",
+   "Free-to-play_Magic_training",
+   "Pay-to-play_Magic_training"
+  ]
+ },
+ "Prayer": {
+  "free": 99,
+  "bring": "Bones or big bones, plus food if hunting giants.",
+  "lore": "At Lumbridge church, Father Aereck tends both the living and the dead. Honouring remains builds Prayer XP. Activating prayers spends points, and praying at an altar restores them.",
+  "steps": [
+   "Collect bones from chickens.",
+   "Bury them or use the Offer option at a suitable altar. Watch the Prayer XP drop.",
+   "Activate Thick Skin. Turn it off after a fight and recharge at the church."
+  ],
+  "tips": [
+   "Try Protect from Magic at 37, Ranged at 40 and Melee at 43.",
+   "Protection reduces damage. Bring food even with points remaining.",
+   "Compare cost per XP before buying more valuable bones."
+  ],
+  "routes": [
+   [
+    1,
+    9,
+    "The Restless Ghost",
+    "Lumbridge church",
+    false,
+    "Ask Father Aereck about the ghost. Bury the ancient bones from the quest reward."
+   ],
+   [
+    1,
+    99,
+    "Gilded altar",
+    "Player-owned house",
+    true,
+    "Use a host’s altar with both burners lit and offer bought or collected bones. Confirm both burners are still smoking before the next batch."
+   ],
+   [
+    10,
+    42,
+    "Farm bones",
+    "Lumbridge farms",
+    false,
+    "Collect bones while training combat and take a full inventory to church. Use bones as you go if space runs out."
+   ],
+   [
+    43,
+    99,
+    "Big bones",
+    "Edgeville Dungeon",
+    false,
+    "Fight hill giants near the brass key exit. Bank the bones at Edgeville or bury them on site."
+   ]
+  ],
+  "sources": [
+   "Prayer",
+   "Free-to-play_Prayer_training",
+   "Pay-to-play_Prayer_training"
+  ]
+ },
+ "Necromancy": {
+  "free": 20,
+  "bring": "Death guard, skull lantern, necroplasm, ink, candles and bones.",
+  "lore": "The spirits of Um help necromancers defend their city. Communion draws souls to the Well of Souls. Combat awards talent points, so alternate the two to learn new powers.",
+  "steps": [
+   "Start Necromancy! at the Draynor lodestone and follow Death into Um.",
+   "Choose a communion at the ritual pedestal. Supply the focus, draw the required glyphs and place candles.",
+   "Stand on the ritual platform to begin. Collect the result and repair depleted glyphs.",
+   "Equip both weapons. Fight undead trolls and spend talent points at the well."
+  ],
+  "tips": [
+   "Use Kili’s tasks to improve equipment before taking on harder undead.",
+   "Store spare ink by the ritual site. At 70 complete The Spirit of War and ask Kili about the tank and power paths. Either path lets you upgrade weapons.",
+   "Disturbances reward attention. Stop and interact with them before they fade."
+  ],
+  "routes": [
+   [
+    1,
+    20,
+    "Communion and trolls",
+    "City of Um",
+    false,
+    "Alternate lesser communion rituals with short combat trips to the troll cave. Learn to summon a skeleton."
+   ],
+   [
+    20,
+    39,
+    "Kili Row",
+    "City of Um",
+    true,
+    "Speak to Kili to begin upgrading your gear. At 24 follow Rune Mythos to learn about necrotic runes. Return to trolls between upgrades."
+   ],
+   [
+    40,
+    59,
+    "Undead training",
+    "Stronghold of Security",
+    true,
+    "Try the zombies in the second level and maintain a conjure. Check Kili’s list again whenever you reach a new weapon tier."
+   ],
+   [
+    60,
+    89,
+    "Greater rituals",
+    "Um ritual site",
+    true,
+    "Clear obstructions on the expanded site. Make necroplasm for ink or perform communions for souls. Respond to every disturbance."
+   ],
+   [
+    60,
+    120,
+    "Bloodveld",
+    "Slayer Tower",
+    true,
+    "After reaching 50 Slayer climb one floor above ground. Fight bloodveld in the south-west wing. Keep your conjures active and bank congealed blood for crafting."
+   ],
+   [
+    90,
+    120,
+    "Powerful rituals",
+    "Um ritual site",
+    true,
+    "Clear the outer ring. Choose powerful communion or necroplasm, then use spare spaces for attraction glyphs to encourage disturbances."
+   ]
+  ],
+  "sources": [
+   "Necromancy",
+   "Free-to-play_Necromancy_training",
+   "Pay-to-play_Necromancy_training",
+   "Necromancy_training"
+  ]
+ },
+ "Mining": {
+  "free": 110,
+  "bring": "A pickaxe on your tool belt and an ore box.",
+  "lore": "Dwarven smiths depend on two things, a steady ore supply and the right mixtures of metal. Each swing chips away at a rock’s progress bar. Filling it yields ore.",
+  "steps": [
+   "Click a copper rock near the Lumbridge smithy. Wait for the bar to fill.",
+   "Mine tin too. Click the ore box to store your ore.",
+   "Deposit both at the furnace and smelt a bronze bar."
+  ],
+  "tips": [
+   "After 15, click again to refill stamina.",
+   "Switch to a sparkling rockertunity for a stronger swing.",
+   "Upgrade both your pickaxe and ore box as new metals unlock."
+  ],
+  "routes": [
+   [
+    1,
+    9,
+    "Copper and tin",
+    "Lumbridge",
+    false,
+    "Mine equal amounts beside the smithy. Forge your first ore box with bronze bars."
+   ],
+   [
+    10,
+    19,
+    "Iron",
+    "South-west Varrock mine",
+    false,
+    "Exit the south gate, turn west and work the iron rocks. Deposit at Varrock west bank."
+   ],
+   [
+    20,
+    29,
+    "Coal",
+    "Gunnarsgrunn (Barbarian Village)",
+    false,
+    "Click coal near the Stronghold entrance. Combine with iron for steel."
+   ],
+   [
+    30,
+    39,
+    "Mithril",
+    "South-east Varrock mine",
+    false,
+    "Follow the city wall east from the south gate. Fill your ore box and save coal for the furnace."
+   ],
+   [
+    40,
+    49,
+    "Adamantite",
+    "Rimmington mine",
+    false,
+    "Mine adamantite east of the village. Gather luminite separately at the Dwarven luminite mine."
+   ],
+   [
+    50,
+    110,
+    "Runite",
+    "Crandor",
+    false,
+    "After reaching Crandor during Dragon Slayer, use either coastal mine. From level 60 the Mining Guild is closer to a bank."
+   ],
+   [
+    60,
+    79,
+    "Orichalcite",
+    "Mining Guild",
+    true,
+    "Take an upgraded pickaxe and bank ore in Falador. Collect drakolith separately for bars."
+   ],
+   [
+    80,
+    99,
+    "Banite",
+    "Glacor Cave",
+    true,
+    "After Ritual of the Mahjarrat, mine away from the glacors. Without access, use the mine north of the Fremennik Province."
+   ],
+   [
+    100,
+    110,
+    "Primal rocks",
+    "Daemonheim peninsula",
+    true,
+    "Rotate between the different ore deposits outside the castle. A full mix feeds primal bar production."
+   ]
+  ],
+  "sources": [
+   "Mining",
+   "Free-to-play_Mining_training",
+   "Pay-to-play_Mining_training"
+  ]
+ },
+ "Smithing": {
+  "free": 110,
+  "bring": "Ore or bars, a hammer and a few free backpack slots.",
+  "lore": "Falador’s Artisans’ Workshop turns raw metal into armour. Heat affects your progress per strike. The forge heats the project and the anvil shapes it.",
+  "steps": [
+   "Deposit ores at a furnace and smelt bars.",
+   "At a forge select a metal, item and base tier. Begin the project.",
+   "Click the anvil. Return to the forge as heat drops.",
+   "Reopen the forge and select an upgrade with the original item in your pack."
+  ],
+  "tips": [
+   "Keep bars in the metal bank to save space.",
+   "Queue several unfinished projects before going to the anvil.",
+   "Compare the cost of upgrading armour with starting another base item."
+  ],
+  "routes": [
+   [
+    1,
+    9,
+    "Bronze",
+    "Lumbridge smithy",
+    false,
+    "Smelt copper with tin. Make a pickaxe and ore box, then spare armour."
+   ],
+   [
+    10,
+    19,
+    "Iron",
+    "Lumbridge smithy",
+    false,
+    "Smelt iron and make platebodies. At 10 check the forge for available upgrades."
+   ],
+   [
+    20,
+    29,
+    "Steel",
+    "Artisans’ Workshop",
+    false,
+    "Go to south-east Falador. Use iron and coal. Reheat steel projects regularly."
+   ],
+   [
+    30,
+    39,
+    "Mithril",
+    "Artisans’ Workshop",
+    false,
+    "Smelt mithril with coal. Work a base platebody through the available upgrade tiers."
+   ],
+   [
+    40,
+    49,
+    "Adamant",
+    "Artisans’ Workshop",
+    false,
+    "Combine adamantite with luminite. Upgrade a smaller armour piece if you have few bars."
+   ],
+   [
+    50,
+    110,
+    "Rune",
+    "Artisans’ Workshop",
+    false,
+    "Use runite and luminite to make rune armour. Continue upgrading each item to its highest available tier."
+   ],
+   [
+    60,
+    99,
+    "Burial armour",
+    "Artisans’ Workshop",
+    true,
+    "Select burial equipment at the burial anvil using fully upgraded armour. The item is consumed. Move from orikalkum to necronium, bane and elder rune every ten levels."
+   ],
+   [
+    100,
+    110,
+    "Primal upgrades",
+    "Artisans’ Workshop",
+    true,
+    "Smelt Daemonheim ores into primal bars. Check total bar cost before starting a full burial set."
+   ]
+  ],
+  "sources": [
+   "Smithing",
+   "Free-to-play_Smithing_training",
+   "Pay-to-play_Smithing_training"
+  ]
+ },
+ "Fishing": {
+  "free": 99,
+  "bring": "Crayfish cage, fly fishing rod and feathers. Check the tool belt first.",
+  "lore": "Fishing villages like Catherby feed coastal traders and travellers. The ripple on the water is a moving fishing spot and its menu determines what tackle works.",
+  "steps": [
+   "Find bubbles at Lumbridge and choose Cage.",
+   "When the spot moves, click the next set of bubbles.",
+   "Cook the catch or deposit it raw for a later Cooking session."
+  ],
+  "tips": [
+   "Right-click to choose between Lure and Bait.",
+   "Feathers are consumed even with the rod on your belt.",
+   "Fish near a permanent fire to train Cooking on the same trip."
+  ],
+  "routes": [
+   [
+    1,
+    19,
+    "Crayfish",
+    "River Lum",
+    false,
+    "Cage crayfish near Lumbridge church. Follow the moving spots along the shore."
+   ],
+   [
+    20,
+    99,
+    "Trout and salmon",
+    "Gunnarsgrunn (Barbarian Village)",
+    false,
+    "Choose Lure on the river east of the village. From 30, salmon join the catch automatically. Bank at Edgeville."
+   ],
+   [
+    40,
+    71,
+    "Lobsters",
+    "Catherby beach",
+    true,
+    "Use a lobster pot on cage spots and bank in town. This route favours food supplies over speed."
+   ],
+   [
+    72,
+    92,
+    "Desert fish",
+    "Menaphos Port district",
+    true,
+    "After The Jack of Spades, fish by the docks with a rod and bait. Use the local deposit facilities as reputation improves."
+   ],
+   [
+    93,
+    99,
+    "Waterfall fishing",
+    "Prifddinas",
+    true,
+    "After Plague’s End, check grapple, Agility and Strength requirements for the waterfall. Catch crystal urchins and move up tiers when available."
+   ]
+  ],
+  "sources": [
+   "Fishing",
+   "Free-to-play_Fishing_training",
+   "Pay-to-play_Fishing_training"
+  ]
+ },
+ "Cooking": {
+  "free": 99,
+  "bring": "Raw food and a range. For cakes bring a tin, flour, milk and an egg.",
+  "lore": "The Duke’s cook guards a particularly useful range at Lumbridge Castle. After Cook’s Assistant you can use it to reduce the chance of burning certain foods.",
+  "steps": [
+   "Use raw crayfish on the range.",
+   "Pick the food and start a batch. Burnt portions give no Cooking XP.",
+   "Bank cooked portions for your next combat trip."
+  ],
+  "tips": [
+   "Choose a lower recipe if a large fraction burns.",
+   "A range handles baking as well as fish.",
+   "Try combining ingredients in a cake tin at 40 and bake the mixture on a range."
+  ],
+  "routes": [
+   [
+    1,
+    14,
+    "Crayfish or shrimp",
+    "Lumbridge",
+    false,
+    "Catch crayfish by the church. Use a nearby fire or the castle range after Cook’s Assistant."
+   ],
+   [
+    15,
+    24,
+    "Trout",
+    "Gunnarsgrunn (Barbarian Village)",
+    false,
+    "Fly fish at 20 Fishing or bring raw trout. Use the permanent fire near the fishing spots."
+   ],
+   [
+    25,
+    39,
+    "Salmon",
+    "Gunnarsgrunn (Barbarian Village)",
+    false,
+    "Cook salmon beside the river. Fill spare slots with trout and cook the two batches separately."
+   ],
+   [
+    40,
+    99,
+    "Lobsters",
+    "Lumbridge Castle",
+    false,
+    "Withdraw raw lobsters upstairs, cook downstairs and bank. Switch to swordfish at 45 if the cost of burnt portions is acceptable."
+   ],
+   [
+    80,
+    99,
+    "Sharks",
+    "Catherby",
+    true,
+    "Use the range near the bank. Cooking gauntlets from Family Crest reduce waste on sharks."
+   ]
+  ],
+  "sources": [
+   "Cooking",
+   "Free-to-play_Cooking_training",
+   "Pay-to-play_Cooking_training"
+  ]
+ },
+ "Crafting": {
+  "free": 110,
+  "bring": "Flax, cowhide, coins for tanning, needle and thread.",
+  "lore": "Rimmington’s Crafting Guild brings several trades together. A single skill covers leatherwork, spinning, jewellery and gem cutting, but each uses a different workstation.",
+  "steps": [
+   "Take cowhides to the Al Kharid tanner and pay for soft leather.",
+   "Use a needle with leather while carrying thread. Select a simple pair of gloves.",
+   "Compare your leather gear with the Ranged armour you already own."
+  ],
+  "tips": [
+   "Uncut and cut gems are different items. Only the uncut version gives cutting XP.",
+   "Use a bank preset for repeated crafts.",
+   "Keep bowstrings for Fletching or sell them to fund the next method."
+  ],
+  "routes": [
+   [
+    1,
+    21,
+    "Bowstrings",
+    "Lumbridge Castle",
+    false,
+    "Use flax at the spinning wheel one floor above ground. Bank upstairs."
+   ],
+   [
+    22,
+    26,
+    "Sapphire necklaces",
+    "Al Kharid",
+    false,
+    "Take cut sapphires and gold bars to the furnace. Select necklaces with a necklace mould."
+   ],
+   [
+    27,
+    42,
+    "Emeralds",
+    "Al Kharid bank",
+    false,
+    "Use a chisel on uncut emeralds. Save the cut gems for jewellery or sell to fund another batch."
+   ],
+   [
+    43,
+    110,
+    "Diamonds",
+    "Grand Exchange",
+    false,
+    "Test a small batch of uncut diamonds. Check resale value before buying in bulk."
+   ],
+   [
+    75,
+    99,
+    "Harps",
+    "Prifddinas",
+    true,
+    "After Plague’s End play a harp in the Ithell district. Retune when the harp falls out of tune and save harmonic dust."
+   ],
+   [
+    100,
+    110,
+    "Adorning",
+    "Crafting Guild",
+    true,
+    "Adorn a fully upgraded starbloom or apex hide set. Adorning destroys the entire set, so check the price first."
+   ]
+  ],
+  "sources": [
+   "Crafting",
+   "Free-to-play_Crafting_training",
+   "Pay-to-play_Crafting_training"
+  ]
+ },
+ "Woodcutting": {
+  "free": 110,
+  "bring": "Hatchet on your tool belt, wood box and spare backpack space.",
+  "lore": "From the bowyers of Seers’ Village to the builders at Fort Forinthry, craftspeople depend on logs. A tree can yield several logs before you need to move.",
+  "steps": [
+   "Click an ordinary tree and wait for a log.",
+   "Fill a wood box or bank when your backpack fills.",
+   "Move to a second tree when the first becomes a stump."
+  ],
+  "tips": [
+   "Upgrade your hatchet whenever your Woodcutting level allows.",
+   "Bank logs for Fletching or add them to a bonfire.",
+   "A nearby bank can make a common tree worth more than a rare one far away."
+  ],
+  "routes": [
+   [
+    1,
+    9,
+    "Trees",
+    "Lumbridge",
+    false,
+    "Use the trees outside the castle. Keep your first logs for arrow shafts."
+   ],
+   [
+    10,
+    19,
+    "Oaks",
+    "South-west Varrock",
+    false,
+    "Find the broad trees near the west bank. Chop a full load and deposit your logs."
+   ],
+   [
+    20,
+    110,
+    "Willows",
+    "Draynor Village",
+    false,
+    "Cut by the shore south of the bank. Watch for dark wizards if your combat level is low."
+   ],
+   [
+    40,
+    49,
+    "Maples",
+    "South Varrock",
+    false,
+    "Look east of the lodestone beyond the dark wizards. Approach from the side to avoid their attacks."
+   ],
+   [
+    50,
+    110,
+    "Acadia",
+    "North of Al Kharid",
+    false,
+    "Cut near the fire altar. Fill a wood box, then bank near Kharid-et."
+   ],
+   [
+    68,
+    84,
+    "Choking ivy",
+    "Falador walls",
+    true,
+    "Find ivy on the wall and cut until the patch vanishes. Ivy gives XP without filling your pack with logs."
+   ],
+   [
+    105,
+    110,
+    "Petrified wood",
+    "Fenmoor Totems",
+    true,
+    "Find the active petrified tree and choose the petrified wood option. If you have no access yet, keep cutting eternal magic trees instead."
+   ]
+  ],
+  "sources": [
+   "Woodcutting",
+   "Free-to-play_Woodcutting_training",
+   "Pay-to-play_Woodcutting_training"
+  ]
+ },
+ "Firemaking": {
+  "free": 110,
+  "bring": "Tinderbox, logs and an open square near a bank.",
+  "lore": "A campfire on a trade route can serve many travellers. Adding fuel to a bonfire offers a temporary maximum life point bonus as well as Firemaking XP.",
+  "steps": [
+   "Take normal logs out of a bank.",
+   "Light one outside or find a campfire. Choose Add logs.",
+   "Select one log type and let the batch burn."
+  ],
+  "tips": [
+   "The same bonfire can cook your raw fish.",
+   "Click visiting fire spirits before they vanish.",
+   "Check log prices. A higher tier can cost much more for a small XP increase."
+  ],
+  "routes": [
+   [
+    1,
+    14,
+    "Normal logs",
+    "Lumbridge",
+    false,
+    "Cut trees near the castle and add the logs to a single bonfire."
+   ],
+   [
+    15,
+    29,
+    "Oak logs",
+    "Varrock west bank",
+    false,
+    "Withdraw oak logs and feed the same fire outside between trips."
+   ],
+   [
+    30,
+    44,
+    "Willow logs",
+    "Draynor Village",
+    false,
+    "Cut willows on the shore. Burn them before returning to the trees."
+   ],
+   [
+    45,
+    110,
+    "Maple logs",
+    "Grand Exchange",
+    false,
+    "Find an active bonfire or light one nearby. Buy one inventory first to check the cost."
+   ],
+   [
+    60,
+    74,
+    "Yew logs",
+    "Grand Exchange",
+    false,
+    "Add yews to a bonfire if your budget allows. Switch back to maple to save coins."
+   ],
+   [
+    75,
+    110,
+    "Magic logs",
+    "Grand Exchange",
+    false,
+    "Compare magic logs with yews before buying. Use a preset for full backpacks."
+   ]
+  ],
+  "sources": [
+   "Firemaking",
+   "Free-to-play_Firemaking_training",
+   "Pay-to-play_Firemaking_training"
+  ]
+ },
+ "Fletching": {
+  "free": 110,
+  "bring": "Knife, logs, feathers, arrowheads and bowstrings.",
+  "lore": "A fletcher supplies archers with both bows and ammunition. Arrow shafts are stackable, while unfinished bows each take a slot.",
+  "steps": [
+   "Use a knife on logs. Choose arrow shafts.",
+   "Add feathers to make headless arrows.",
+   "Attach bronze arrowheads or bank the headless arrows for better tips later."
+  ],
+  "tips": [
+   "A flax spinning session supplies bowstrings.",
+   "Check the cost of the string against the value of the finished bow.",
+   "Keep shafts and feathers together for a portable training method."
+  ],
+  "routes": [
+   [
+    1,
+    9,
+    "Arrows",
+    "Lumbridge farms",
+    false,
+    "Cut ordinary logs into shafts and collect feathers from chickens. Combine them before adding tips."
+   ],
+   [
+    10,
+    19,
+    "Oak bows",
+    "Varrock west bank",
+    false,
+    "Cut oak shortbows and string them. Switch to oak longbows at 15."
+   ],
+   [
+    20,
+    39,
+    "Willow bows",
+    "Draynor Village",
+    false,
+    "Cut willows near the bank. Make shortbows, then longbows from 25."
+   ],
+   [
+    40,
+    49,
+    "Maple bows",
+    "Grand Exchange",
+    false,
+    "Fletch maple shortbows. At 45 choose longbows when cutting the next batch."
+   ],
+   [
+    50,
+    110,
+    "Rune arrows",
+    "Grand Exchange",
+    false,
+    "Attach rune arrowheads to headless arrows. Price both ingredients and sell a test batch before scaling up."
+   ],
+   [
+    100,
+    110,
+    "Eternal magic bows",
+    "Woodcutters’ Grove",
+    true,
+    "Bring eternal magic logs and check the bow recipe. Work through upgrades using available supplies."
+   ]
+  ],
+  "sources": [
+   "Fletching",
+   "Free-to-play_Fletching_training",
+   "Pay-to-play_Fletching_training"
+  ]
+ },
+ "Runecrafting": {
+  "free": 110,
+  "bring": "Rune essence and an air talisman for altars. Runespan provides its own essence.",
+  "lore": "Runecrafters use ancient altars to bind elemental power into essence. Inside Runespan, wizards study how runes form. Its local runes pay for travel between islands.",
+  "steps": [
+   "Take an air talisman to the mysterious ruins near Varrock.",
+   "Use it on the ruins and click the altar to convert your essence.",
+   "Leave via the portal. For a self-contained training trip visit the Wizards’ Tower."
+  ],
+  "tips": [
+   "Rune essence differs from the pure essence needed for many advanced runes.",
+   "In Runespan keep several rune types to pay for platforms.",
+   "Claim rewards with Runespan points when you leave."
+  ],
+  "routes": [
+   [
+    1,
+    32,
+    "Lower Runespan",
+    "Wizards’ Tower",
+    false,
+    "Cross the bridge south of Draynor. Use the low-level portal upstairs. Collect floating essence and siphon air creatures, then nearby nodes."
+   ],
+   [
+    20,
+    110,
+    "Body runes",
+    "West of Gunnarsgrunn (Barbarian Village)",
+    false,
+    "Take a body talisman and essence between Edgeville bank and the body altar. Keep the runes to cast spells."
+   ],
+   [
+    33,
+    110,
+    "Middle Runespan",
+    "Wizards’ Tower",
+    false,
+    "Move up via the ladder. Siphon creatures for more essence and spend it on temporary nodes. Remain here on free worlds."
+   ],
+   [
+    66,
+    110,
+    "Upper Runespan",
+    "Wizards’ Tower",
+    true,
+    "Use the ladder to the upper floor. Gather the runes required for the next platform before leaving an island."
+   ]
+  ],
+  "sources": [
+   "Runecrafting",
+   "Free-to-play_Runecrafting_training",
+   "Pay-to-play_Runecrafting_training"
+  ]
+ },
+ "Dungeoneering": {
+  "free": 120,
+  "bring": "Ring of kinship. Bank your normal equipment before entering.",
+  "lore": "Daemonheim’s warped halls change each time you enter. Each floor has its own supplies and a boss. Prestige rewards finishing different floors before starting a new cycle.",
+  "steps": [
+   "Take the boat from Al Kharid to Daemonheim. Ask the tutor for a ring.",
+   "Open the ring’s party interface and form a party, even alone. Pick a small floor and complexity 1.",
+   "Take food and a weapon from the starting room. Follow coloured keys to matching doors.",
+   "Kill the boss and exit by the ladder. Check the floor off before starting the next one."
+  ],
+  "tips": [
+   "Bind useful equipment so it returns next time.",
+   "Higher complexity adds more puzzles and skills. Work up to 6.",
+   "Reset progress only after every accessible floor is checked. Your actual skill level is safe."
+  ],
+  "routes": [
+   [
+    1,
+    10,
+    "First frozen floors",
+    "Daemonheim",
+    false,
+    "Choose the lowest unchecked floor. Practise looking at the map each time you find a key."
+   ],
+   [
+    11,
+    28,
+    "Complexity practice",
+    "Daemonheim",
+    false,
+    "Open every accessible room on a small layout. Solve puzzles and learn to recognise doors that require all enemies defeated."
+   ],
+   [
+    29,
+    69,
+    "Prestige cycles",
+    "Daemonheim",
+    false,
+    "Run early floors quickly. Spend more time exploring the highest unlocked ones. Reset after the final available floor."
+   ],
+   [
+    70,
+    120,
+    "Group floors",
+    "Daemonheim",
+    false,
+    "Invite a group for larger layouts. Call out key doors and move the group gatestone near unfinished branches."
+   ],
+   [
+    71,
+    120,
+    "Deeper floors",
+    "Daemonheim",
+    true,
+    "Continue beyond the free floor limit. Explore occult and later warped floors as they unlock and bind improved weapons."
+   ]
+  ],
+  "sources": [
+   "Dungeoneering",
+   "Free-to-play_Dungeoneering_training",
+   "Pay-to-play_Dungeoneering_training"
+  ]
+ },
+ "Agility": {
+  "free": 5,
+  "bring": "Light gear, food and an emergency teleport.",
+  "lore": "Gnome scouts train on courses designed to test balance and timing. Completing the entire circuit usually pays more than repeating one obstacle.",
+  "steps": [
+   "Enter the Burthorpe course at the start marker.",
+   "Click the next obstacle when your character finishes moving.",
+   "Cross the final obstacle and check for the lap bonus. If it is missing, repeat the course in order."
+  ],
+  "tips": [
+   "Turn on obstacle highlighting if available.",
+   "Carry food to recover from failed obstacles.",
+   "Try shortcuts during regular travel to see what the skill unlocks."
+  ],
+  "routes": [
+   [
+    1,
+    5,
+    "Practice course",
+    "Burthorpe",
+    false,
+    "Follow the course markers around the training ground. Finish each lap before restarting."
+   ],
+   [
+    5,
+    34,
+    "Gnome course",
+    "Tree Gnome Stronghold",
+    true,
+    "Start at the log. Follow the net, platform and rope, then finish by crawling through a pipe."
+   ],
+   [
+    35,
+    64,
+    "Barbarian course",
+    "Barbarian Outpost",
+    true,
+    "Finish Alfred Grimhand’s Barcrawl for access. Use the pipe and follow the circuit, returning to the first obstacle after a fall."
+   ],
+   [
+    65,
+    84,
+    "Oasis laps",
+    "Het’s Oasis",
+    true,
+    "Travel north from Al Kharid. Follow obstacles around the water and cross the finish for the bonus."
+   ],
+   [
+    85,
+    99,
+    "Full island circuit",
+    "Anachronia",
+    true,
+    "Start at base camp and complete every section in sequence. Save codex pages to unlock movement upgrades."
+   ]
+  ],
+  "sources": [
+   "Agility",
+   "Pay-to-play_Agility_training",
+   "Agility_training"
+  ]
+ },
+ "Thieving": {
+  "free": 5,
+  "bring": "Food, empty slots and a teleport.",
+  "lore": "The Thieves’ Guild beneath Lumbridge trains pickpockets and safecrackers. Each target has a different success rate. Getting caught briefly stuns and may hurt you.",
+  "steps": [
+   "Find a man or woman in Lumbridge.",
+   "Right-click and choose Pickpocket. Wait for the theft to finish.",
+   "Check life points after a stun. Eat before the next attempt if needed."
+  ],
+  "tips": [
+   "Stay near a bank for food.",
+   "Take the Thieves’ Guild capers as they unlock to prepare for safes.",
+   "During safecracking, react to a flash to speed up progress."
+  ],
+  "routes": [
+   [
+    1,
+    5,
+    "Pockets",
+    "Lumbridge",
+    false,
+    "Practise on men and women near the castle. Keep the coins."
+   ],
+   [
+    5,
+    19,
+    "Baker’s stall",
+    "East Ardougne",
+    true,
+    "Stand behind the stall away from guards. Steal cakes and save them for later pickpocketing."
+   ],
+   [
+    20,
+    39,
+    "Silk stall",
+    "East Ardougne",
+    true,
+    "Watch the guards’ paths. Steal while screened by the stall and bank the silk."
+   ],
+   [
+    40,
+    61,
+    "Master farmers",
+    "Draynor Village",
+    true,
+    "Pickpocket the farmer by the market. Bank useful seeds and bring cakes."
+   ],
+   [
+    62,
+    75,
+    "Misthalin safes",
+    "Thieves’ Guild",
+    true,
+    "After all capers, collect a stethoscope and loot bag from the trainer. Visit safes in Lumbridge and Varrock. Fence your loot at the guild."
+   ],
+   [
+    76,
+    120,
+    "Regional safes",
+    "Falador and Ardougne",
+    true,
+    "Add Asgarnian safes at 76 and Kandarin at 83. Rotate towns while safes reset."
+   ],
+   [
+    95,
+    120,
+    "Heists",
+    "Vault of Hereditas",
+    true,
+    "Check the heist requirements before entry. Learn patrol paths on short runs, then extend your route as you gain confidence."
+   ]
+  ],
+  "sources": [
+   "Thieving",
+   "Pay-to-play_Thieving_training",
+   "Thieving_training"
+  ]
+ },
+ "Herblore": {
+  "free": 5,
+  "bring": "Clean guam, vials of water and eyes of newt.",
+  "lore": "Taverley’s druids know how to turn plants and other ingredients into medicine. A herb in water makes an unfinished potion. A second ingredient determines the effect.",
+  "steps": [
+   "Ask Kaqemeex about Druidic Ritual and follow the druids’ introduction.",
+   "Add a clean guam to a vial of water.",
+   "Add an eye of newt, then inspect the attack potion before drinking it."
+  ],
+  "tips": [
+   "Keep each ingredient in equal quantities.",
+   "Buying unfinished potions skips the mixing stage but may cost more.",
+   "Check the dose count before combining finished potions."
+  ],
+  "routes": [
+   [
+    1,
+    5,
+    "Druidic Ritual",
+    "Taverley",
+    false,
+    "Meet Kaqemeex at the stone circle. Follow the quest, then make attack potions once you reach 3."
+   ],
+   [
+    5,
+    11,
+    "Attack potions",
+    "Taverley",
+    true,
+    "Buy supplies from the local shop. Combine guam potions with eyes of newt."
+   ],
+   [
+    12,
+    37,
+    "Strength potions",
+    "Burthorpe bank",
+    true,
+    "Mix tarromin with water and add limpwurt roots. Try energy potions at 26 with harralander and chocolate dust."
+   ],
+   [
+    38,
+    54,
+    "Prayer potions",
+    "Grand Exchange",
+    true,
+    "Add snape grass to ranarr potions. Save a few for Slayer. At 45 try irit with eyes of newt for super attack."
+   ],
+   [
+    55,
+    87,
+    "Super strength",
+    "Grand Exchange",
+    true,
+    "Combine kwuarm potions with limpwurt roots. Bank finished potions for extreme strength."
+   ],
+   [
+    88,
+    95,
+    "Extreme potions",
+    "Grand Exchange",
+    true,
+    "Add clean avantoe to three-dose super attack potions. At 89 add dwarf weed to three-dose super strength instead. Stock all extreme varieties as they unlock."
+   ],
+   [
+    96,
+    120,
+    "Overloads",
+    "Grand Exchange",
+    true,
+    "Combine the required three-dose extreme potions with torstol. Check the recipe before buying, especially if you also plan to make combination potions."
+   ]
+  ],
+  "sources": [
+   "Herblore",
+   "Pay-to-play_Herblore_training",
+   "Herblore_training"
+  ]
+ },
+ "Farming": {
+  "free": 5,
+  "bring": "Rake, seed dibber, spade, compost and three seeds per allotment.",
+  "lore": "The fields around Ardougne produce vegetables while Manor Farm breeds livestock. Crops keep growing after you leave, so a short visit can fit between quests.",
+  "steps": [
+   "Rake an empty patch. Apply compost and plant three potato seeds.",
+   "Inspect the crop. Water it or ask the gardener what payment guarantees protection.",
+   "Return later with a spade, harvest and replant."
+  ],
+  "tips": [
+   "A tool leprechaun can note much of your harvest.",
+   "Trees award substantial XP when you check their health.",
+   "At the farm check animal traits, health, happiness and food before breeding."
+  ],
+  "routes": [
+   [
+    1,
+    5,
+    "Potatoes",
+    "South of Falador",
+    false,
+    "Use the Falador allotments on free worlds. Plant both patches and check back after other activities."
+   ],
+   [
+    5,
+    16,
+    "Onions and cabbages",
+    "Catherby",
+    true,
+    "Plant onions, then cabbages from 7. Add flowers in the central patch when available. Start oak trees at 15 using watered saplings."
+   ],
+   [
+    17,
+    44,
+    "Player-owned farm",
+    "Manor Farm",
+    true,
+    "Bring 20 Construction. Learn pen management from Granny Potterington north of Ardougne. Feed rabbits and check them at each growth stage."
+   ],
+   [
+    45,
+    74,
+    "Maple trees",
+    "Falador Park and Varrock Palace",
+    true,
+    "Plant watered maple saplings in tree patches. Pay for protection and return to check health. At 60 consider yews."
+   ],
+   [
+    75,
+    120,
+    "Magic trees and animals",
+    "Gnome Stronghold and Manor Farm",
+    true,
+    "Plant a magic sapling, pay the gardener and return when grown. Check your animal pens between tree trips. Add dinosaurs on Anachronia once eligible."
+   ]
+  ],
+  "sources": [
+   "Farming",
+   "Pay-to-play_Farming_training",
+   "Farming_training"
+  ]
+ },
+ "Hunter": {
+  "free": 5,
+  "bring": "Bird snares, spare backpack space and later flowers or box traps.",
+  "lore": "From the hunters of the Feldip Hills to Dundee’s crocodiles, different regions reward different techniques. You can learn to read the difference between a successful trap and a collapsed one.",
+  "steps": [
+   "Place a snare in a crimson swift’s flight path.",
+   "Wait for the bird to land. Check a successful trap for feathers and other loot.",
+   "Pick up a fallen snare and set it again."
+  ],
+  "tips": [
+   "Bring spare traps in case you move on too soon.",
+   "Spread traps across flight paths as your limit rises.",
+   "At the oasis, target insects close to the crocodile to shorten the swim."
+  ],
+  "routes": [
+   [
+    1,
+    5,
+    "Crimson swifts",
+    "North of Taverley druids",
+    false,
+    "Lay a snare among the red birds. Watch the trap instead of chasing a bird."
+   ],
+   [
+    5,
+    10,
+    "Crimson swifts",
+    "Taverley",
+    true,
+    "Reset collapsed snares and collect feathers. Move a few squares if birds never pass over the trap."
+   ],
+   [
+    11,
+    18,
+    "Cerulean twitches",
+    "Rellekka Hunter area",
+    true,
+    "Find the blue birds in the snowy hunting grounds. Place snares on their routes."
+   ],
+   [
+    19,
+    29,
+    "Tropical wagtails",
+    "Feldip Hills",
+    true,
+    "Find the colourful birds in the jungle hunting area. Place a second trap at 20."
+   ],
+   [
+    30,
+    69,
+    "Crocodile hunting",
+    "Het’s Oasis",
+    true,
+    "Talk to Dundee. Build a flower basket and supply roses to attract gliding whirligigs. Direct a crocodile to retrieve them. Change to irises for swift whirligigs at 50."
+   ],
+   [
+    70,
+    110,
+    "Advanced whirligigs",
+    "Het’s Oasis",
+    true,
+    "Supply hydrangeas for hasty whirligigs. At 90 switch to hollyhocks for speedy ones. Buy stacking upgrades from Dundee."
+   ]
+  ],
+  "sources": [
+   "Hunter",
+   "Pay-to-play_Hunter_training",
+   "Hunter_training"
+  ]
+ },
+ "Slayer": {
+  "free": 5,
+  "bring": "Combat gear, food and the protective item recommended by your master.",
+  "lore": "Slayer masters commission hunts when ordinary weapons or armour cannot solve a monster problem. Only eligible kills on your current assignment count towards the task.",
+  "steps": [
+   "Ask Jacquelyn in Lumbridge for a task.",
+   "Ask for advice. Check your target, remaining count and required equipment before travelling.",
+   "Kill one target, confirm the counter drops and return to a master when it reaches zero."
+  ],
+  "tips": [
+   "Check combat level as well as Slayer before changing masters.",
+   "Some creatures need a special finishing item. Check before the fight.",
+   "Keep points available to cancel a difficult assignment."
+  ],
+  "routes": [
+   [
+    1,
+    5,
+    "First assignment",
+    "Lumbridge",
+    false,
+    "Find Jacquelyn and use her recommended starting area. Take food and stop if your task counter does not move."
+   ],
+   [
+    5,
+    44,
+    "Master assignments",
+    "Lumbridge and Burthorpe",
+    true,
+    "Finish tasks from Jacquelyn. At 40 combat check Turael or Spria in Burthorpe. Their tasks do not build a points streak. Avoid resetting another master’s task through them."
+   ],
+   [
+    45,
+    74,
+    "Soul Reaper alongside tasks",
+    "Death’s office",
+    true,
+    "At 60 combat ask Death for a boss assignment. Pick a manageable encounter if offered. Continue normal tasks between daily contracts."
+   ],
+   [
+    75,
+    98,
+    "Higher masters",
+    "Shilo Village",
+    true,
+    "After Shilo Village and at 100 combat, try Duradel or Lapalok. If unavailable, keep using your best accessible master. Plan a teleport for each task."
+   ],
+   [
+    99,
+    120,
+    "Slayer Codex",
+    "Sunken Pyramid",
+    true,
+    "Travel from Menaphos to meet Faiza. Carry ushabti on tasks and deposit captured souls for your collection. Keep doing assignments for regular XP."
+   ]
+  ],
+  "sources": [
+   "Slayer",
+   "Pay-to-play_Slayer_training",
+   "Slayer_training"
+  ]
+ },
+ "Summoning": {
+  "free": 5,
+  "bring": "Empty pouches, spirit shards, charms and one secondary ingredient per pouch.",
+  "lore": "Pikkupstix teaches how charms give spirit familiars a temporary presence in Gielinor. Creating a pouch, calling the familiar and spending a scroll are separate actions.",
+  "steps": [
+   "Visit Pikkupstix for Wolf Whistle.",
+   "Use the obelisk downstairs. Select a pouch and check charm colour, shard count and secondary ingredient.",
+   "Infuse your supplies. Summon one familiar outdoors and check its timer."
+  ],
+  "tips": [
+   "Save charms from Slayer trips, even colours you cannot use yet.",
+   "Keep shards and pouches stacked and fill other slots with ingredients.",
+   "Empty a beast of burden before its timer expires."
+  ],
+  "routes": [
+   [
+    1,
+    5,
+    "Spirit wolves",
+    "Taverley",
+    false,
+    "Use gold charms, shards, empty pouches and wolf bones at Pikkupstix’s obelisk. At 4 try raw chicken for dreadfowl."
+   ],
+   [
+    5,
+    15,
+    "Dreadfowl",
+    "Taverley",
+    true,
+    "Load raw chicken and gold charms at the bank. Infuse one inventory and repeat."
+   ],
+   [
+    16,
+    51,
+    "Granite crabs",
+    "Taverley",
+    true,
+    "Use iron ore and gold charms. Check the infusion interface for other colours as your stock changes."
+   ],
+   [
+    52,
+    73,
+    "Spirit terrorbirds",
+    "Taverley",
+    true,
+    "Combine raw bird meat with gold charms, pouches and shards. Keep some pouches for extra carrying space."
+   ],
+   [
+    74,
+    95,
+    "Granite lobsters",
+    "Taverley",
+    true,
+    "Bring 500 g granite pieces and crimson charms. Split larger granite first."
+   ],
+   [
+    96,
+    99,
+    "Pack yaks",
+    "Taverley",
+    true,
+    "Use yak hides with crimson charms. Save pouches for longer boss trips."
+   ]
+  ],
+  "sources": [
+   "Summoning",
+   "Pay-to-play_Summoning_training",
+   "Summoning_training"
+  ]
+ },
+ "Divination": {
+  "free": 5,
+  "bring": "Empty backpack space. A bank is useful for storing energy.",
+  "lore": "Guthix’s memories linger in wisps around energy rifts. Harvesting creates memories and energy. The rift lets you trade one for the other or sacrifice energy for extra experience.",
+  "steps": [
+   "Talk to Orla Fairweather near the pale wisps.",
+   "Click a wisp to form a spring. Harvest until it fades.",
+   "At the rift choose whether to keep energy or spend it for more XP. Convert your memories."
+  ],
+  "tips": [
+   "Harvest an enriched spring when one appears.",
+   "Save energy to make the next boon.",
+   "Work near other diviners so you can share longer-lasting springs."
+  ],
+  "routes": [
+   [
+    1,
+    5,
+    "Pale wisps",
+    "South-east Draynor",
+    false,
+    "Follow Orla’s introduction and convert one full backpack at the central rift."
+   ],
+   [
+    5,
+    9,
+    "Pale springs",
+    "Draynor",
+    true,
+    "Prioritise enriched memories and keep some energy for your next boon."
+   ],
+   [
+    10,
+    19,
+    "Flickering wisps",
+    "Falador",
+    true,
+    "Walk east of the lodestone and alternate between nearby springs and the central rift."
+   ],
+   [
+    20,
+    29,
+    "Bright wisps",
+    "East of Varrock",
+    true,
+    "Find the colony beyond the city wall. Make your boon before settling into a long session."
+   ],
+   [
+    30,
+    49,
+    "Glowing wisps",
+    "South of Seers’ Village",
+    true,
+    "Harvest east of the Sorcerer’s Tower. Move to sparkling wisps when available or stay here for convenience."
+   ],
+   [
+    50,
+    59,
+    "Gleaming wisps",
+    "Karamja",
+    true,
+    "Find the colony north-east of the nature altar. Bring a teleport and watch for hostile creatures in the jungle."
+   ],
+   [
+    60,
+    69,
+    "Vibrant wisps",
+    "South Feldip Hills",
+    true,
+    "Use the nearby spirit tree if unlocked. Convert memories at the rift and keep energy for later use."
+   ],
+   [
+    70,
+    99,
+    "Hall of Memories",
+    "Memorial to Guthix",
+    true,
+    "Descend below the memorial. Fill jars from active memories, then deposit them. Follow changing memories for more XP."
+   ],
+   [
+    77,
+    99,
+    "Colossi",
+    "Havenhythe",
+    true,
+    "Progress through Heralds of Crimson to unlock the activity. Take a memory stone to a colossus remnant and charge it at the matching site."
+   ],
+   [
+    95,
+    99,
+    "Incandescent wisps",
+    "West of Castle Wars",
+    true,
+    "Collect energy for divine charges. If you prefer XP, change the rift setting to consume energy."
+   ]
+  ],
+  "sources": [
+   "Divination",
+   "Pay-to-play_Divination_training",
+   "Divination_training"
+  ]
+ },
+ "Construction": {
+  "free": 20,
+  "bring": "Coins, hammer, saw, planks and spare nails.",
+  "lore": "An estate agent can sell you a house of your own. At Fort Forinthry, the same skills build workshops and fortifications for an entire settlement. A room or building unlocks new places to work.",
+  "steps": [
+   "Ask an estate agent about a house and find its portal.",
+   "Enter in building mode. Choose a chair hotspot in the parlour and check the plank and nail costs.",
+   "Build a chair. Remove it only when you have materials for another one."
+  ],
+  "tips": [
+   "Ordinary nails may bend. Bring extras.",
+   "Removing furniture does not refund materials.",
+   "At the fort, follow the highlighted hotspot to keep your progress moving."
+  ],
+  "routes": [
+   [
+    1,
+    20,
+    "Parlour furniture",
+    "Player-owned house",
+    false,
+    "Use ordinary planks and nails for crude wooden chairs. Upgrade to wooden chairs when available. Stop at 20 on free worlds."
+   ],
+   [
+    1,
+    40,
+    "New Foundations",
+    "Varrock Palace",
+    true,
+    "Begin the fort quest and follow the building tutorial. Prepare materials at the workstations and complete the highlighted sections."
+   ],
+   [
+    20,
+    39,
+    "Oak furniture",
+    "Player-owned house",
+    true,
+    "Build oak chairs and other unlocked oak pieces. Use a bank preset to replenish planks."
+   ],
+   [
+    40,
+    69,
+    "Construction contracts",
+    "Estate agents",
+    true,
+    "Ask for a contract. Check the client’s address and materials before leaving. Repair each highlighted fitting and turn in the job."
+   ],
+   [
+    70,
+    120,
+    "Fort buildings",
+    "Fort Forinthry",
+    true,
+    "After New Foundations choose the highest accessible project at the blueprint table. Supply its frames and stone wall segments. Reinforce completed buildings for repeat training."
+   ]
+  ],
+  "sources": [
+   "Construction",
+   "Pay-to-play_Construction_training",
+   "Construction_training"
+  ]
+ },
+ "Archaeology": {
+  "free": 20,
+  "bring": "Mattock, archaeology journal and space for soil and damaged artefacts.",
+  "lore": "The guild pieces together the history of Gielinor through excavations. A restored find can complete a collector’s set, illuminate a mystery or help unlock a relic power at the monolith.",
+  "steps": [
+   "Meet Acting Guildmaster Reiniger east of Varrock for Archaeology 101.",
+   "Excavate a hotspot. Follow the moving time sprite between matching deposits.",
+   "Deposit materials in a cart. Inspect your damaged find to see what is missing.",
+   "Restore it at a workbench and look in the journal for a collector."
+  ],
+  "tips": [
+   "Material caches supply specific missing resources.",
+   "Check how many copies different collectors need before leaving a site.",
+   "Keep up with qualifications. They require more than a skill level."
+  ],
+  "routes": [
+   [
+    1,
+    4,
+    "Archaeology 101",
+    "Archaeology Campus",
+    false,
+    "Follow Reiniger’s tutorial, restore the first artefact and activate the introductory relic."
+   ],
+   [
+    5,
+    20,
+    "Venator remains",
+    "Kharid-et",
+    false,
+    "Speak to Dr Nabanik. Head down the slope and excavate the remains. Restore a dagger and light crossbow. At 12 move to legionary remains and collect journal pages."
+   ],
+   [
+    20,
+    41,
+    "Infernal Source",
+    "Jolly Boar Inn",
+    true,
+    "Talk to the site manager at the inn north-east of Varrock. Start at the lodge bar storage and alternate with Kharid-et to finish collections."
+   ],
+   [
+    42,
+    69,
+    "Everlight",
+    "Morytania",
+    true,
+    "Meet the excavation team at the coast. Begin at prodromoi remains and restore every new type of artefact. Revisit older digs for missing collection pieces."
+   ],
+   [
+    70,
+    89,
+    "Stormguard Citadel and Warforge",
+    "Ikovian memorial and Feldip Hills",
+    true,
+    "Check your Assistant qualification first. Study an arch at the Temple of Ikov at 70. Recover the tools needed to explore its islands. At 76 add Warforge and follow the mysteries in your journal."
+   ],
+   [
+    90,
+    120,
+    "High-level collections",
+    "Archaeology Campus",
+    true,
+    "Use the journal to find your newest unlocked hotspot. Excavate enough copies for each collector, then send research teams between trips. At 99 check the guild’s qualification list."
+   ]
+  ],
+  "sources": [
+   "Archaeology",
+   "Pay-to-play_Archaeology_training",
+   "Archaeology_training"
+  ]
+ },
+ "Invention": {
+  "free": 0,
+  "bring": "80 Crafting, 80 Divination and 80 Smithing without boosts. Later bring divine charges, an augmentor and suitable equipment.",
+  "lore": "Doc’s guild combines metalwork, craft and divine energy. Augmented equipment gains its own levels as you use it. Cashing in those levels awards Invention XP.",
+  "steps": [
+   "Visit the Invention Guild north of Falador and speak to Doc.",
+   "Use the workbench to discover a blueprint. Arrange the selected modules for a better result.",
+   "Finish the tutorial, add divine charges to your charge pack and augment a compatible item.",
+   "Use the item. Inspect it regularly to check its level before disassembling or siphoning."
+  ],
+  "tips": [
+   "Disassembly destroys the original item. Start with something replaceable.",
+   "Siphoning keeps the item and resets its level.",
+   "Check the charge pack before long sessions. Augmented equipment needs power."
+  ],
+  "routes": [
+   [
+    1,
+    3,
+    "First discoveries",
+    "Invention Guild",
+    true,
+    "Learn from Doc. Discover available blueprints and disassemble inexpensive spare items for materials."
+   ],
+   [
+    4,
+    26,
+    "Augmented weapons",
+    "Invention Guild and Slayer tasks",
+    true,
+    "Augment a compatible weapon you can replace. Train with it to your current item level cap and disassemble it. Research higher equipment caps at the bench."
+   ],
+   [
+    27,
+    59,
+    "First siphons",
+    "Invention workbench",
+    true,
+    "Discover the equipment siphon. Level expensive weapons through combat, then siphon rather than destroy them. Unlock the level 10 item cap when available."
+   ],
+   [
+    60,
+    120,
+    "Repeated siphons",
+    "Combat or gathering locations",
+    true,
+    "Learn the higher equipment level blueprint. Siphon expensive gear at item level 12 for a large reward. Alternatively use augmented tools while Fishing, Mining or Woodcutting."
+   ]
+  ],
+  "sources": [
+   "Invention",
+   "Pay-to-play_Invention_training",
+   "Invention_training"
+  ]
+ }
+}

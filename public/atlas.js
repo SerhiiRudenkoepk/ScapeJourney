@@ -1,4 +1,14 @@
 const atlasKinds=['lands','npcs','items'],atlasStore={},atlasFilters={},atlasState={market:null}
+// Directory queries belong to the current World section, not the next visit.
+let atlasRouteSection=null
+function resetAtlasSearch(nextSection){
+ if(atlasRouteSection!==nextSection&&atlasKinds.includes(atlasRouteSection)){
+  const state=atlasFilters[atlasRouteSection]
+  if(state){state.term='';state.p=0}
+ }
+ atlasRouteSection=nextSection
+}
+
 function atlasRead(file){
  if(!atlasStore[file])atlasStore[file]=fetch(file+'.json').then(r=>{if(!r.ok)throw Error();return r.json()}).catch(e=>{delete atlasStore[file];throw e})
  return atlasStore[file]
@@ -18,19 +28,7 @@ function isKnown(name){
  const p=profile(),key=linked({name},p.quests||{})
  return !!(key&&p.quests[key]===2)||p.loreDone?.[norm(name)]===true
 }
-function loreCard(row){
- const [name,race,loc,region,cases,bio]=row
- const nearby=atlasState.lands.filter(a=>loc.toLowerCase().includes(a[0].toLowerCase()))
- const facts=[race,loc,atlasReg(region)].filter(Boolean)
- const intro=bio||(!cases.length?'':('Appears in '+cases.length+(cases.length===1?' story':' stories')+'. '+(cases.some(c=>isKnown(c[0]))?'Your completed entries are open below.':'Choose an entry below to see where to start.')))
- return '<h2>'+npcPortrait(name)+esc(name)+'</h2><p class="atlasMeta">'+facts.map(esc).join(' · ')+'</p><p>'+esc(intro)+'</p>'+nearby.map(a=>atlasLink('lands',a)).join(' · ')+
- atlasInfo('Story by quest',cases.length?'<p>Only completed stories are visible. Mark a quest here if your progress hasn’t synced. This changes your local handbook only.</p>'+cases.map(([quest,line],i)=>{
- const known=isKnown(quest),starter=byQuest.get(norm(quest)),p=profile(),synced=p.quests?.[linked({name:quest},p.quests||{})]===2
- const hint=atlasState.starts[quest]||''
- const entry=questData.some(z=>z[0]===quest)?anchor('quests/all/'+norm(quest),esc(quest)):atlasWiki(quest)
- return '<section class="chapter '+(known?'unsealed':'sealed')+'"><div>'+(known?'✓ ':'🔒 ')+entry+'</div>'+(known?'<p>'+esc(line)+'</p><small>'+atlasWiki(name,'Character history · spoilers')+' · '+atlasWiki(line.startsWith('“')?'Transcript:'+quest:quest,'Quest source')+'</small>':'<small>Complete this quest to reveal the entry.</small>'+(hint?'<p>Start · '+esc(hint)+'</p>':''))+(!starter&&synced?'':known&&starter?anchor('quests/'+starter.id,'Edit journal'):'<button data-chapter="'+i+'">'+(known?'Undo completion':'Mark completed')+'</button>')+'</section>'
- }).join(''):'')+'<p>'+atlasWiki(name,'Full Wiki page · may contain spoilers')+'</p>'
-}
+function loreCard(row){return expandedNPC(row)}
 function localQuest(name){
  const starter=byQuest.get(norm(name))
  if(starter){changeQuest(starter,2);return}
@@ -38,16 +36,7 @@ function localQuest(name){
  a.loreDone={...a.loreDone,[norm(name)]:!isKnown(name)}
  localStorage[profileKey()]=JSON.stringify(a)
 }
-function landCard(row){
- const [name,region,intro,travel]=row
- const npc=atlasState.npcs.filter(a=>a[2].toLowerCase().includes(name.toLowerCase())||name===region&&a[3].includes(region))
- const starts=Object.entries(atlasState.starts).filter(([q,t])=>t.toLowerCase().includes(name.toLowerCase()))
- const nearby=atlasState.lands.filter(a=>a[1]===region&&a!==row)
- return '<h2>'+esc(name)+'</h2><p class="atlasMeta">'+esc(region)+'</p>'+mapView(name)+(expeditions[name]?'<h3>Before entering</h3><p>'+spot(expeditions[name])+'</p>':'')+(caverns[name]?anchor('dungeons','← Dungeon directory'):'')+'<p>'+esc(intro)+'</p>'+(travel?'<p>'+esc(travel)+'</p>':'')+atlasWiki(landWiki[name]||name,'Map & travel guide')+
- atlasInfo('Quest starts',starts.map(([q,t])=>'<p>'+anchor('quests/all/'+norm(q),esc(q))+' · '+esc(t)+'</p>').join(''))+
- atlasInfo('Quest NPCs ('+npc.length+')',npc.map(a=>atlasLink('npcs',a)).join(' · '))+
- atlasInfo('More in '+esc(region),nearby.map(a=>atlasLink('lands',a)).join(' · '))
-}
+function landCard(row){return expandedLand(row)}
 async function prices(){
  if(Date.now()-(atlasState.fetched||0)<60000)return atlasState.market
  if(!atlasState.wait)atlasState.wait=(async()=>{
@@ -113,7 +102,7 @@ async function atlas(k,id){
  if(items)itemCard(row,card)
  else if(people){
  card.innerHTML=loreCard(row)
- card.onclick=e=>{const i=e.target.dataset.chapter;if(i!=null){localQuest(row[4][+i][0]);card.innerHTML=loreCard(row)}}
+ card.onclick=e=>{const i=e.target.dataset.chapter;if(i!=null){localQuest(loreCases(row)[+i].q);card.innerHTML=loreCard(row)}}
  }else {card.innerHTML=landCard(row);if(innerWidth<=780)card.scrollIntoView()}
  return
  }
@@ -124,8 +113,8 @@ async function atlas(k,id){
  function draw(){
  const t=state.term.trim().toLowerCase(),f=state.filter
  const result=rows.filter(a=>{
- if(f&&!(items?(f==='Grand Exchange'?a[3]:f==='Outside the GE'?!a[3]:f==='Free'?!a[7]:a[7]):people?(f==='With unlocked lore'?a[4].some(c=>isKnown(c[0])):a[3].toLowerCase().includes(f.toLowerCase())):a[1]===f))return false
- return !t||(items?a.slice(0,3):people?[...a.slice(0,4),...a[4].map(c=>c[0])]:a.slice(0,2)).join(' ').toLowerCase().includes(t)
+ if(f&&!(items?(f==='Grand Exchange'?a[3]:f==='Outside the GE'?!a[3]:f==='Free'?!a[7]:a[7]):people?(f==='With unlocked lore'?loreCases(a).some(c=>isKnown(c.q)):a[3].toLowerCase().includes(f.toLowerCase())):a[1]===f))return false
+ return !t||(items?a.slice(0,3):people?[...a.slice(0,4),...Object.keys(npcHistory(a).chapters)]:a.slice(0,2)).join(' ').toLowerCase().includes(t)
  })
  const score=a=>{let name=a[items?1:0].toLowerCase();return (items&&String(a[0])===t?100:name===t?20:name.startsWith(t)?10:0)+(items?a[3]*2+Number(!a[2]):0)}
  if(t)result.sort((a,b)=>score(b)-score(a))
@@ -133,7 +122,7 @@ async function atlas(k,id){
  $('#atlasCount').textContent=tally(result.length)+' results · Page '+(state.p+1)+' of '+total
  const visible=result.slice(state.p*size,(state.p+1)*size)
  grid.innerHTML=visible.map(a=>{
- const subtitle=items?(a[3]?'GE':a[4]?'Outside GE':'Untradeable')+' · '+(a[2]||'#'+a[0]):people?[a[2]||atlasReg(a[3]),a[4].length?(a[4].every(c=>isKnown(c[0]))?'✓ ':'🔒 ')+a[4].filter(c=>isKnown(c[0])).length+' / '+a[4].length+' unlocked':''].filter(Boolean).join(' · '):a[1]
+ const subtitle=items?(a[3]?'GE':a[4]?'Outside GE':'Untradeable')+' · '+(a[2]||'#'+a[0]):people?[a[2]||atlasReg(a[3]),loreCases(a).length?(loreCases(a).every(c=>isKnown(c.q))?'✓ ':'🔒 ')+loreCases(a).filter(c=>isKnown(c.q)).length+' / '+loreCases(a).length+' unlocked':''].filter(Boolean).join(' · '):a[1]
  return atlasLink(k,a,(items?atlasImage(a[0]):people?npcPortrait(a[0]):'')+'<span><b>'+esc(a[items?1:0])+'</b><small>'+esc(subtitle)+'</small>'+(items&&a[3]?'<small data-trade="'+a[0]+'"></small>':'')+'</span>')
  }).join('')||'<p>No matches. Try another name or filter.</p>'
  if(items)prices().then(()=>grid.querySelectorAll('[data-trade]').forEach(el=>{

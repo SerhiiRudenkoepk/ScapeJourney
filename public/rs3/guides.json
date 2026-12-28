@@ -1,0 +1,614 @@
+[
+ [
+  "Novice",
+  "Find your next step",
+  "Dein nächstes Ziel",
+  "Finish Tutorial Island and open the Adventure Guide. Pick one early activity and pin it to the tracker. If several arrows compete for your attention, untrack the others before leaving Lumbridge.",
+  "Schließe die Insel der Ausbilder ab und öffne den Abenteuerführer. Wähle eine frühe Aufgabe und verfolge sie. Wenn mehrere Pfeile erscheinen, blende die anderen Ziele aus, bevor du Lumbridge verlässt.",
+  "Adventure Guide",
+  ""
+ ],
+ [
+  "Novice",
+  "Set up Classic mode",
+  "Klassische Oberfläche",
+  "In Classic mode, enable an extra bar under Settings → Combat → Action Bar. Put food, a prayer and a movement ability there so they stay in reach when your weapon changes.",
+  "Aktiviere im klassischen Modus unter Einstellungen → Kampf → Aktionsleiste eine weitere Leiste. Lege dort Essen, ein Gebet und eine Bewegungsfähigkeit ab. So bleiben sie bei einem Waffenwechsel erreichbar.",
+  "Action bar",
+  ""
+ ],
+ [
+  "Novice",
+  "Make a bank preset",
+  "Bankvorlage anlegen",
+  "Equip a weapon and armour, pack food and leave room for loot. Save the setup in an unused bank preset slot. After your first trip, check your remaining food before updating the preset.",
+  "Lege Waffe und Rüstung an, nimm Essen mit und lass Platz für Beute. Speichere alles in einer freien Bankvorlage. Schau nach dem ersten Ausflug, wie viel Essen übrig ist, und passe die Vorlage an.",
+  "Bank preset",
+  ""
+ ],
+ [
+  "Novice",
+  "Tools that travel with you",
+  "Werkzeuge für unterwegs",
+  "Check the tool belt before buying a tool. Add a better pickaxe when your Mining level allows it. Remember that gathered ore still needs space in your inventory or ore box.",
+  "Prüfe vor dem Kauf den Werkzeuggürtel. Ergänze eine bessere Spitzhacke, sobald deine Bergbau-Stufe reicht. Das Erz braucht weiterhin Platz im Inventar oder in der Erzbox.",
+  "Tool belt",
+  ""
+ ],
+ [
+  "Novice",
+  "Start Slayer in Lumbridge",
+  "Berserker in Lumbridge",
+  "Look for Jacquelyn in Lumbridge Market. Ask for an assignment, read the monster name and check whether it needs special equipment. Return for a new assignment after the counter reaches zero.",
+  "Suche Jacquelyn auf dem Markt von Lumbridge. Hol dir einen Auftrag und prüfe, ob das Monster besondere Ausrüstung erfordert. Wenn der Zähler null erreicht, kannst du den nächsten Auftrag holen.",
+  "Jacquelyn Manslaughter",
+  ""
+ ],
+ [
+  "Combat",
+  "Auto Revolution",
+  "Automatische Revolution",
+  "Start with Single-target for a boss and Multi-target for groups. Auto Revolution arranges abilities for your current weapon and unlocks. Switch to standard Revolution when you want to decide the order yourself.",
+  "Wähle für Bosse ein Einzelziel und für Gruppen mehrere Ziele. Die automatische Revolution ordnet Fähigkeiten passend zu deiner Waffe und deinen Freischaltungen. Mit der normalen Revolution bestimmst du die Reihenfolge selbst.",
+  "Revolution",
+  ""
+ ],
+ [
+  "Combat",
+  "Make a manual safety bar",
+  "Manuelle Schutzleiste",
+  "Keep Freedom and Anticipation within reach. Use Anticipation before a predictable stun and Freedom to break a stun that has already landed. Practise the two timings separately.",
+  "Halte Befreiung und Voraussicht griffbereit. Nutze Voraussicht vor einer erwarteten Betäubung und Befreiung, wenn du schon betäubt bist. Übe beide Zeitpunkte getrennt.",
+  "Freedom",
+  ""
+ ],
+ [
+  "Combat",
+  "Spend adrenaline deliberately",
+  "Adrenalin gezielt einsetzen",
+  "Watch the adrenaline bar while basic abilities fire. Read the cost of your strongest attack. Save enough for the next vulnerable phase instead of spending it just before a boss becomes immune.",
+  "Beobachte das Adrenalin bei Basisfähigkeiten. Prüfe die Kosten deines stärksten Angriffs. Hebe genug für die nächste verwundbare Phase auf, wenn der Boss gleich immun wird.",
+  "Adrenaline",
+  ""
+ ],
+ [
+  "Combat",
+  "Turn a hit into healing",
+  "Einen Treffer in Heilung verwandeln",
+  "Equip a shield and practise Resonance just before one large, healable hit. A weak attack from a minion can consume it first. Isolate that minion or wait until its attack lands.",
+  "Trage einen Schild und nutze Resonanz kurz vor einem starken, heilbaren Treffer. Ein kleiner Angriff eines Dieners kann den Effekt vorzeitig verbrauchen. Trenne ihn vom Boss oder warte seinen Treffer ab.",
+  "Resonance",
+  ""
+ ],
+ [
+  "Combat",
+  "Read your target",
+  "Ziel untersuchen",
+  "Check the weakness icon beside the target. For a monster weak to arrows, take a bow with suitable arrows. Compare your damage potential before and after changing equipment on the same monster.",
+  "Achte auf das Schwächesymbol am Ziel. Gegen ein Monster mit Pfeilschwäche helfen ein Bogen und passende Pfeile. Vergleiche dein Schadenspotenzial vor und nach dem Ausrüstungswechsel am selben Gegner.",
+  "Weakness",
+  ""
+ ],
+ [
+  "Combat",
+  "Necromancy basics",
+  "Grundlagen der Nekromantie",
+  "Equip a death guard and skull lantern. Soul Sap builds residual souls for Volley of Souls. Check the soul counter before firing and carry ectoplasm if you plan to summon conjures.",
+  "Rüste Todeswächter und Schädellaterne aus. Soul Sap sammelt Restseelen für Volley of Souls. Prüfe vor dem Angriff den Zähler und nimm Ektoplasma für deine Beschwörungen mit.",
+  "Necromancy",
+  "Necromancy!"
+ ],
+ [
+  "Bosses",
+  "Arch-Glacor",
+  "Erzglazior",
+  "Enter normal mode with mechanics disabled, then enable Flurry on its own. Switch protection prayers as the attacks change. Add Exposed Core next and focus one arm to escape the ice.",
+  "Beginne im normalen Modus ohne Mechaniken. Aktiviere dann nur Flurry und wechsle passend zum Angriff die Schutzgebete. Schalte danach Exposed Core hinzu und greife einen Arm an, um dem Eis zu entkommen.",
+  "Arch-Glacor",
+  ""
+ ],
+ [
+  "Bosses",
+  "Vindicta & Gorvek",
+  "Vindicta und Gorvek",
+  "In normal mode, step out of the dragonfire line. Once Vindicta mounts Gorvek, watch for the ranged hit between two melee attacks. Switch to ranged protection for that hit and back immediately.",
+  "Verlasse im normalen Modus die Drachenfeuerlinie. Sobald Vindicta auf Gorvek sitzt, folgt zwischen zwei Nahkampftreffern ein Fernangriff. Wechsle dafür kurz zum Fernkampfschutz.",
+  "Vindicta",
+  ""
+ ],
+ [
+  "Bosses",
+  "Helwyr",
+  "Helwyr",
+  "Move out of green mushroom clouds before attacking again. Reserve Resonance for the sweeping cleave. After the frenzy, use Freedom to clear the bleed before it stacks further.",
+  "Verlasse die grünen Pilzwolken, bevor du weiter angreifst. Hebe Resonanz für den weiten Hieb auf. Nutze nach der Raserei Befreiung, um die Blutung zu stoppen.",
+  "Helwyr",
+  ""
+ ],
+ [
+  "Bosses",
+  "Giant Mole",
+  "Riesenmaulwurf",
+  "Enter the lair in Falador Park. When the mole burrows, follow the trail to its next chamber. Kill small moles when they interfere and keep a stun break ready for falling rocks.",
+  "Betritt den Bau im Park von Falador. Folgt der Maulwurf einem Tunnel, führt seine Spur in die nächste Kammer. Erledige störende kleine Maulwürfe und halte Befreiung für Steinschlag bereit.",
+  "Giant Mole",
+  ""
+ ],
+ [
+  "Bosses",
+  "King Black Dragon",
+  "Schwarzer Königsdrache",
+  "Use the artefact near Edgeville for a route that avoids crossing the Wilderness. Combine an anti-dragon shield with an antifire potion and refresh it before the protection wears off.",
+  "Nutze das Artefakt bei Edgeville für den Weg ohne Wildnis. Kombiniere einen Antidrachenschild mit einem Antifeuertrank. Erneuere die Wirkung rechtzeitig.",
+  "King Black Dragon",
+  ""
+ ],
+ [
+  "Dungeons",
+  "Lumbridge Catacombs",
+  "Katakomben von Lumbridge",
+  "Follow Xenia into the cemetery during The Blood Pact. After the quest, descend again for low-level fights. Check the side rooms for demon statuettes that Xenia will buy.",
+  "Folge Xenia beim Blutsbund auf den Friedhof. Kehre danach für leichte Kämpfe zurück. In den Seitenräumen findest du Dämonenstatuetten, die Xenia kauft.",
+  "Lumbridge Catacombs",
+  "The Blood Pact"
+ ],
+ [
+  "Dungeons",
+  "Taverley Dungeon",
+  "Verlies von Taverley",
+  "For the long route to blue dragons, find the jailer in the Black Knights’ base. Use his key to free Velrak and ask about places to explore. Take the dusty key to the locked gate.",
+  "Suche für den langen Weg zu den Blaudrachen den Kerkermeister in der Festung der Schwarzen Ritter. Befreie Velrak mit dessen Schlüssel und frage nach Erkundungen. Öffne das Tor mit dem staubigen Schlüssel.",
+  "Taverley Dungeon",
+  ""
+ ],
+ [
+  "Dungeons",
+  "God Wars Dungeon",
+  "Verlies der Götterkriege",
+  "Bring protection from the factions you will pass. Build kill count for the faction whose general you want to challenge. Check the counter before leaving the main chamber.",
+  "Nimm Schutz vor den Fraktionen auf deinem Weg mit. Besiege Gegner der Fraktion, deren General du herausfordern möchtest. Prüfe den Zähler, bevor du die Haupthalle verlässt.",
+  "God Wars Dungeon",
+  ""
+ ],
+ [
+  "Dungeons",
+  "The Heart of Gielinor",
+  "Das Herz Gielinors",
+  "Inside the second God Wars Dungeon, choose a faction gate and check its combat requirement. Fight its soldiers for entry and collect seals from bosses to build reputation with a rival faction.",
+  "Wähle im zweiten Verlies der Götterkriege ein Fraktionstor und prüfe die Kampfanforderung. Besiege Soldaten für den Zutritt und sammle Bosssiegel für Ansehen bei einer gegnerischen Fraktion.",
+  "Heart of Gielinor",
+  ""
+ ],
+ [
+  "Dungeons",
+  "Temple of Aminishi",
+  "Tempel von Aminishi",
+  "Finish Impressing the Locals and travel from Port Sarim to the island. Start in story mode to learn the barriers. Fight the Sanctum Guardian, Masuta and Seiryu in that order.",
+  "Schließe Impressing the Locals ab und reise von Port Sarim zur Insel. Lerne die Barrieren im Storymodus kennen. Besiege erst die Tempelwache, dann Masuta und schließlich Seiryu.",
+  "Temple of Aminishi",
+  "Impressing the Locals"
+ ],
+ [
+  "Raids",
+  "Mazcab 1 · Roles",
+  "Mazcab 1 · Rollen",
+  "Before jumping into Durzag’s pit, agree who holds the boss, who can take over and who handles each pet. A first-time damage dealer should ask which cages to open. Free the tied goebie once everyone is ready.",
+  "Bestimmt vor dem Sprung in Durzags Grube den Haupttank, einen Ersatz und die Tanks für die Tiere. Frage als neuer Schadensausteiler, welche Käfige du öffnen sollst. Befreit den gefesselten Goebie, sobald alle bereit sind.",
+  "Liberation of Mazcab",
+  ""
+ ],
+ [
+  "Raids",
+  "Mazcab 2 · The horde",
+  "Mazcab 2 · Die Horde",
+  "Watch the gongs for airuts and match your protection to their attack style. When Cormes joins, let the pet tank face him away from the group before you focus your attacks on him.",
+  "Achte bei den Gongs auf Airuts und wähle den passenden Schutz. Lass den Tank Cormes von der Gruppe wegdrehen, sobald das Tier auftaucht. Greift es dann gemeinsam an.",
+  "Beastmaster Durzag",
+  ""
+ ],
+ [
+  "Raids",
+  "Mazcab 3 · Durzag",
+  "Mazcab 3 · Durzag",
+  "Separate Krar and Tuz from Durzag to keep him from growing stronger. Release the caged chargers in small groups. Coordinate tank swaps when incoming damage climbs and finish both pets before the boss.",
+  "Halte Krar und Tuz von Durzag fern, damit er nicht stärker wird. Befreie die Tiere in den Käfigen in kleinen Gruppen. Wechselt den Tank bei steigendem Schaden und tötet beide Begleiter vor dem Boss.",
+  "Beastmaster Durzag",
+  ""
+ ],
+ [
+  "Raids",
+  "Mazcab 4 · Yakamaru",
+  "Mazcab 4 · Yakamaru",
+  "Assign poison and rescue roles before entering. When an orange jellyfish appears, draw it over the cracks and step off them yourself. If you turn blue, pass the effect to a nearby teammate before the hits grow lethal.",
+  "Verteilt vor dem Start die Gift- und Rettungsrollen. Locke die orange Qualle auf die Risse und gehe selbst zur Seite. Färbst du dich blau, gib den Effekt an einen nahen Mitspieler weiter, bevor der Schaden tödlich wird.",
+  "Yakamaru",
+  ""
+ ],
+ [
+  "Raids",
+  "Mazcab 5 · Stun pool",
+  "Mazcab 5 · Betäubungsbecken",
+  "Remove automatic stuns from your rotation. A stun at this pool hurts the entire group. Only the assigned player should stun, once Yakamaru’s damage reduction has visibly slowed the team’s progress.",
+  "Entferne automatische Betäubungen aus der Rotation. Hier verletzt eine Betäubung die ganze Gruppe. Nur der eingeteilte Spieler betäubt, sobald Yakamarus Schadensreduktion den Fortschritt deutlich bremst.",
+  "Yakamaru",
+  ""
+ ],
+ [
+  "Raids",
+  "Mazcab 6 · Mirage",
+  "Mazcab 6 · Trugbilder",
+  "Collect planks before the pools reactivate. If assigned ST5, help kill the stun image and click the pool to deposit five planks. Then follow the leader’s calls while the tanks hold the remaining images.",
+  "Sammle Bretter, bevor die Becken wieder aktiv werden. Als ST5 hilfst du beim Betäubungsbild und klickst danach auf das Becken, um fünf Bretter einzusetzen. Folge anschließend den Ansagen, während die Tanks die übrigen Bilder halten.",
+  "Yakamaru",
+  ""
+ ],
+ [
+  "Activities",
+  "Player-owned ports",
+  "Spielerhafen",
+  "Enter the portal north of Port Sarim with level 90 in a qualifying skill such as Fishing. Match crew morale, combat and seafaring to the voyage requirements. Use the Captain’s Log to return after the tutorial.",
+  "Betritt das Portal im Norden von Port Sarim mit Stufe 90 in einer passenden Fertigkeit wie Fischen. Stimme Moral, Kampf und Seefahrt der Crew auf die Reise ab. Das Logbuch bringt dich nach der Einführung zurück.",
+  "Player-owned port",
+  ""
+ ],
+ [
+  "Activities",
+  "Manor Farm",
+  "Herrenhof",
+  "At 17 Farming and 20 Construction, meet Granny Potterington north of Ardougne. Start with rabbits in a small pen. Fill the trough with suitable food and check growth stages before selling to a buyer.",
+  "Besuche mit Landwirtschaft 17 und Baukunst 20 Oma Potterington nördlich von Ardougne. Beginne mit Kaninchen im kleinen Gehege. Fülle den Trog mit passendem Futter und prüfe vor dem Verkauf die Wachstumsstufe.",
+  "Player-owned farm",
+  ""
+ ],
+ [
+  "Activities",
+  "Tears of Guthix",
+  "Tränen des Guthix",
+  "Return to Juna when eligible and tell her a story. Collect blue tears and move as the streams change. Green streams undo progress. The reward goes toward your lowest eligible skill.",
+  "Kehre zu Juna zurück, sobald du wieder teilnehmen darfst, und erzähle eine Geschichte. Sammle blaue Tränen und wechsle mit den Strömen die Position. Grün kostet Fortschritt. Die Belohnung erhält deine niedrigste geeignete Fertigkeit.",
+  "Tears of Guthix (Distraction and Diversion)",
+  "Tears of Guthix"
+ ],
+ [
+  "Activities",
+  "Penguin Hide and Seek",
+  "Pinguinverstecken",
+  "Start at Ardougne Zoo and look for scenery that moves. Inspect a suspicious bush, rock or crate and use the spy option. Compare recent sightings on your own world because disguises wander.",
+  "Beginne im Zoo von Ardougne und achte auf bewegliche Kulissen. Untersuche verdächtige Büsche, Felsen und Kisten und wähle die Spionageoption. Vergleiche aktuelle Sichtungen auf deiner Welt, denn die Tarnungen wandern.",
+  "Penguin Hide and Seek",
+  "Cold War"
+ ],
+ [
+  "Activities",
+  "Big Game Hunter",
+  "Großwildjagd",
+  "On Anachronia, start with 75 Hunter and 55 Slayer. Gather logs and vines outside the dinosaur’s detection circle. Test poison colours with the first volley and use the strongest one for the next set of spears.",
+  "Starte auf Anachronia mit Jagen 75 und Berserker 55. Sammle Scheite und Ranken außerhalb des Sichtkreises. Teste beim ersten Schuss die Giftfarben und nutze danach die stärkste für deine Speere.",
+  "Big Game Hunter",
+  ""
+ ],
+ [
+  "Travel",
+  "Lodestones",
+  "Magnetiten",
+  "Activate each new lodestone on foot. Home Teleport then offers it as a destination. To shorten the animation, add quick charges through the teleport interface at five law runes per charge.",
+  "Aktiviere jeden neuen Magnetiten zu Fuß. Beim Basisteleport steht er dann als Ziel bereit. Für schnellere Reisen kannst du im Teleportmenü je fünf Gesetzesrunen in eine Schnellladung umwandeln.",
+  "Lodestone Network",
+  ""
+ ],
+ [
+  "Travel",
+  "Fairy rings",
+  "Feenringe",
+  "Progress through A Fairy Tale II until you have permission to use the network. Bring a dramen or lunar staff. Try code DIS for the Wizards’ Tower and save frequently used destinations.",
+  "Spiele den zweiten Teil des Feenmärchens bis zur Erlaubnis für das Netzwerk. Nimm einen Dramen- oder Mondstab mit. Teste DIS für den Turm der Magier und merke dir häufige Ziele.",
+  "Fairy ring",
+  "A Fairy Tale II - Cure a Queen"
+ ],
+ [
+  "Travel",
+  "Spirit trees",
+  "Bäume des Seins",
+  "After Tree Gnome Village, use the tree near the Grand Exchange to reach the village. From there, choose the next branch of the network. The Grand Tree expands your travel options.",
+  "Nutze nach dem Baumgnomendorf den Baum bei der Markthalle, um das Dorf zu erreichen. Wähle dort den nächsten Zweig des Netzes. Der gewaltige Baum erweitert deine Reisemöglichkeiten.",
+  "Spirit tree",
+  "Tree Gnome Village"
+ ],
+ [
+  "Travel",
+  "Gnome gliders",
+  "Gnomengleiter",
+  "Climb to the top of the Grand Tree and talk to Captain Errdo. Choose a destination on the flight map. For a desert trip, look for the stop at Al Kharid.",
+  "Steige auf die Spitze des gewaltigen Baums und sprich mit Kapitän Errdo. Wähle ein Ziel auf der Flugkarte. Für eine Wüstenreise eignet sich der Halt in Al-Kharid.",
+  "Gnome glider",
+  "The Grand Tree"
+ ],
+ [
+  "Travel",
+  "Ectophial",
+  "Ektofläschchen",
+  "Ghosts Ahoy rewards a reusable teleport to the Ectofuntus. Let the refill animation finish before moving away. Run south for Port Phasmatys or west for the nearby farming patches.",
+  "Bei Geister Ahoi erhältst du einen wiederverwendbaren Teleport zum Ektobrunnus. Warte vor dem Loslaufen auf das Auffüllen. Im Süden liegt Port Phasmatys, im Westen findest du Landwirtschaftsparzellen.",
+  "Ectophial",
+  "Ghosts Ahoy"
+ ],
+ [
+  "Money",
+  "Mine iron ore",
+  "Eisenerz abbauen",
+  "At Mining 10, take a suitable pickaxe and an iron ore box to an iron rock. Fill the box before banking. Check the actual sale price of a small stack before committing to a long trip.",
+  "Nimm ab Bergbau 10 eine passende Spitzhacke und eine eiserne Erzbox zu einem Eisenfels mit. Fülle die Box vor dem Bankgang. Prüfe den Verkaufspreis einer kleinen Menge vor einer langen Tour.",
+  "Iron ore",
+  ""
+ ],
+ [
+  "Money",
+  "Tan dragonhides",
+  "Drachenhäute gerben",
+  "Check the spread between green dragonhide and green dragon leather. Subtract tanning fees and selling costs. Test one inventory at the Al Kharid tanner and time the bank trip.",
+  "Vergleiche grüne Drachenhaut und grünes Drachenleder. Ziehe Gerbgebühr und Verkaufskosten ab. Teste beim Gerber in Al-Kharid eine Ladung und miss den Weg zur Bank.",
+  "Green dragon leather",
+  ""
+ ],
+ [
+  "Money",
+  "Clean herbs",
+  "Kräuter säubern",
+  "Compare a grimy herb with its clean version at your Herblore level. Test a small buy and sale first. Account for the exchange fee and check how many you can clean in a minute.",
+  "Vergleiche ein schmutziges Kraut auf deiner Pflanzenkunde-Stufe mit der sauberen Variante. Teste erst kleine Käufe und Verkäufe. Berücksichtige die Gebühr und zähle, wie viele du in einer Minute säuberst.",
+  "Herb",
+  ""
+ ],
+ [
+  "Money",
+  "Craft nature runes",
+  "Naturrunen herstellen",
+  "At Runecrafting 44, compare the cost of pure essence with nature rune sales. Take a nature talisman or tiara for altar entry on Karamja. Fill any available pouches before each trip.",
+  "Vergleiche ab Runenfertigung 44 die Kosten reiner Essenz mit dem Erlös für Naturrunen. Nimm für den Altar auf Karamja einen Naturtalisman oder eine Tiara mit. Fülle vor jeder Runde deine Beutel.",
+  "Nature rune",
+  ""
+ ],
+ [
+  "Money",
+  "Harvest divine energy",
+  "Göttliche Energie sammeln",
+  "Choose a wisp colony appropriate to your Divination level. Harvest memories, then choose energy conversion at the rift. Price the energy you keep against the time spent gathering.",
+  "Wähle eine Funkenkolonie passend zu deiner Stufe in Mystik. Sammle Erinnerungen und wandle sie am Riss in Energie um. Vergleiche den Erlös mit deiner Sammelzeit.",
+  "Divine energy",
+  ""
+ ],
+ [
+  "Achievements",
+  "Lumbridge · Beginner",
+  "Lumbridge · Einsteiger",
+  "Open Area Tasks and select the beginner Lumbridge set. Work through the castle and town tasks, then visit Explorer Jack in Lumbridge for the first explorer’s ring.",
+  "Öffne die Gebietsaufgaben und wähle das Einsteigerset für Lumbridge. Erledige die Aufgaben in Schloss und Stadt und besuche dann Entdecker Jack in Lumbridge für den ersten Entdeckerring.",
+  "Beginner Lumbridge achievements",
+  ""
+ ],
+ [
+  "Achievements",
+  "Lumbridge · Easy",
+  "Lumbridge · Leicht",
+  "Complete the easy set across Lumbridge and Draynor. Bring your first explorer’s ring to Bob at the axe shop in Lumbridge to collect the next tier.",
+  "Schließe alle leichten Aufgaben in Lumbridge und Draynor ab. Nimm deinen ersten Entdeckerring zu Bob im Axtladen von Lumbridge mit, um die nächste Stufe zu erhalten.",
+  "Easy Lumbridge achievements",
+  ""
+ ],
+ [
+  "Achievements",
+  "Varrock · Easy",
+  "Varrock · Leicht",
+  "Track the easy Varrock tasks in the achievement list. Visit Rat Burgiss on the road south of town after the final checkmark. Put on Varrock armour 1 for a chance at double ore on early rocks.",
+  "Verfolge die leichten Aufgaben von Varrock. Besuche nach dem letzten Häkchen Rat Burgiss an der Straße südlich der Stadt. Mit Varrock-Harnisch 1 hast du bei einfachen Felsen eine Chance auf doppeltes Erz.",
+  "Easy Varrock achievements",
+  ""
+ ],
+ [
+  "Achievements",
+  "Falador · Easy",
+  "Falador · Leicht",
+  "Complete the easy Falador area tasks, including stops outside the city walls. Claim Falador shield 1 from Redbeard Frank at Port Sarim. Its prayer restoration can help on an early boss trip.",
+  "Erledige die leichten Aufgaben von Falador, auch außerhalb der Stadtmauern. Hole den Falador-Schild 1 bei Rotbart Frank in Port Sarim. Seine Gebetsaufladung hilft beim ersten Bosskampf.",
+  "Easy Falador achievements",
+  ""
+ ],
+ [
+  "Achievements",
+  "Fremennik · Easy",
+  "Fremennik · Leicht",
+  "Check the easy Fremennik list before setting off for Rellekka. Group coastal tasks together and visit the council workman on the bridge south of town once the list is complete.",
+  "Prüfe vor der Reise nach Rellekka die leichten Fremennik-Aufgaben. Erledige die Küstenaufgaben zusammen und besuche anschließend den Arbeiter des Rats auf der Brücke südlich der Stadt.",
+  "Easy Fremennik achievements",
+  ""
+ ],
+ [
+  "Achievements",
+  "Jack of All Trades",
+  "Alleskönner",
+  "Collect and inspect the non-combat skilling pets required for this title. Check the pets you already own before choosing your next skill. When a pet item drops, use it to register the unlock in your collection.",
+  "Sammle und untersuche die für diesen Titel erforderlichen Haustiere der Nichtkampffertigkeiten. Sieh vor der Wahl deiner nächsten Fertigkeit in deiner Sammlung nach. Benutze den erhaltenen Haustiergegenstand, um den Fund zu registrieren.",
+  "Jack of All Trades",
+  ""
+ ],
+ [
+  "Pets",
+  "Rocky",
+  "Rocky",
+  "This little rock follows miners. Mine ordinary ore rocks for a chance at the unlock. Take an ore box and keep a slot free for the pet item. A long dry spell is possible.",
+  "Dieser kleine Stein begleitet Bergleute. Baue Erz an normalen Felsen ab. Nimm eine Erzbox mit und halte einen Platz für den Haustiergegenstand frei. Der Fund kann lange auf sich warten lassen.",
+  "Rocky pet",
+  ""
+ ],
+ [
+  "Pets",
+  "Bubbles",
+  "Bubbles",
+  "Bubbles is the Fishing pet. Catch fish at a regular fishing spot and follow it when it moves. Keep a familiar with banking abilities or choose a nearby bank for long sessions.",
+  "Bubbles ist das Haustier für Fischen. Angle an einem normalen Angelplatz und folge ihm, wenn er wandert. Nutze für längere Runden einen passenden Vertrauten oder eine nahe Bank.",
+  "Bubbles pet",
+  ""
+ ],
+ [
+  "Pets",
+  "Woody",
+  "Woody",
+  "Cut trees for a chance to meet Woody, the Woodcutting pet. Choose a grove with several trees so you can switch as soon as one falls. The unlock is random.",
+  "Fälle Bäume für eine Chance auf Woody, das Haustier für Holzfällerei. Wähle eine Gruppe von Bäumen, damit du nach jedem gefällten Baum direkt wechseln kannst. Der Fund ist zufällig.",
+  "Woody pet",
+  ""
+ ],
+ [
+  "Pets",
+  "Archie",
+  "Archie",
+  "Archie can turn up while excavating at an Archaeology hotspot. Follow the time sprite to the next active spot and take a soil box to extend your dig.",
+  "Archie kann bei Ausgrabungen auftauchen. Folge dem Zeitgeist zur nächsten aktiven Grabungsstelle und bringe eine Erdbox mit, damit du länger graben kannst.",
+  "Archie pet",
+  ""
+ ],
+ [
+  "Pets",
+  "Willow",
+  "Willow",
+  "Willow is tied to Divination. Harvest a spring until it disappears and move to another wisp. Keep harvesting around the rift for repeated chances at the pet.",
+  "Willow gehört zu Mystik. Sammle an einer Quelle, bis sie verschwindet, und wechsle dann zum nächsten Funken. Weitere Versuche am Riss geben dir neue Chancen auf das Haustier.",
+  "Willow pet",
+  ""
+ ],
+ [
+  "Pets",
+  "Ramsay",
+  "Ramsay",
+  "Ramsay is the Cooking companion. Cook fish in batches on a range near a bank. Pick a fish you rarely burn so the same session also supplies food for combat.",
+  "Ramsay begleitet Köche. Bereite Fisch an einem Herd nahe der Bank zu. Wähle eine Sorte, die dir selten anbrennt. So erhältst du zugleich Proviant für Kämpfe.",
+  "Ramsay pet",
+  ""
+ ],
+ [
+  "Pets",
+  "Dojo Mojo",
+  "Dojo Mojo",
+  "Complete laps on an Agility course such as the Gnome Stronghold course for a chance at Dojo Mojo. Learn the order of the obstacles before trying to improve lap times.",
+  "Laufe Runden auf einem Gewandtheitskurs wie dem in der Gnomenfestung, um Dojo Mojo zu bekommen. Lerne zuerst die Reihenfolge der Hindernisse und verbessere dann deine Rundenzeit.",
+  "Dojo Mojo pet",
+  ""
+ ],
+ [
+  "Pets",
+  "Bernie",
+  "Bernie",
+  "Bernie is the Firemaking pet. Feed logs to a bonfire for a chance at the unlock. Stock the bank with logs you can burn at your current level before starting.",
+  "Bernie gehört zur Funkenschlag-Fertigkeit. Lege Scheite in ein Lagerfeuer, um eine Chance auf das Haustier zu erhalten. Sammle vorher genug Scheite für deine aktuelle Stufe.",
+  "Bernie pet",
+  ""
+ ],
+ [
+  "Lands",
+  "Lumbridge",
+  "Lumbridge",
+  "Duke Horacio’s castle overlooks the River Lum, where a bridge carries travellers toward Al Kharid. The churchyard hides catacombs much older than the market above them. Meet Xenia beside the graves to descend.",
+  "Das Schloss von Herzog Horacio überblickt den Lum. Über die Brücke geht es Richtung Al-Kharid. Unter dem Kirchhof liegen Katakomben, die viel älter sind als der Markt. Xenia wartet bei den Gräbern.",
+  "Lumbridge",
+  "The Blood Pact"
+ ],
+ [
+  "Lands",
+  "Senntisten",
+  "Senntisten",
+  "East of modern Varrock lie the remains of the Zarosian capital. The imperial court once ruled a vast stretch of Gielinor from here. Its buried cathedral now overlooks the fronts of the Elder God Wars.",
+  "Östlich von Varrock liegen die Reste der zarosischen Hauptstadt. Von hier regierte der Kaiserhof einst weite Teile Gielinors. Die verschüttete Kathedrale überragt heute die Fronten der Urgötterkriege.",
+  "Senntisten",
+  "City of Senntisten"
+ ],
+ [
+  "Lands",
+  "Prifddinas",
+  "Prifddinas",
+  "The eight elven clans shape crystal through song. The city’s districts carry their names and specialities. From the Tower of Voices, head toward Ithell for craftsmanship or Cadarn for combat training.",
+  "Acht Elfenclans formen Kristall durch Gesang. Die Stadtteile tragen ihre Namen und spiegeln ihre Künste wider. Vom Turm der Stimmen geht es zu Ithell für Handwerk oder zu Cadarn für Kampftraining.",
+  "Prifddinas",
+  "Plague's End"
+ ],
+ [
+  "Lands",
+  "Menaphos",
+  "Menaphos",
+  "Across the water from Sophanem, the Golden City draws merchants, scholars, sailors and labourers into four districts. Choose a district to support before training there so its residents recognise your work.",
+  "Gegenüber von Sophanem liegt die Goldene Stadt. Händler, Gelehrte, Seeleute und Arbeiter prägen ihre vier Viertel. Wähle vor dem Training ein Viertel aus, damit seine Bewohner deine Arbeit anerkennen.",
+  "Menaphos",
+  "The Jack of Spades"
+ ],
+ [
+  "Lands",
+  "City of Um",
+  "Stadt Um",
+  "The dead gather beside a lake in the Underworld. Empty streets gradually fill as souls return. Start at the ritual site and revisit the city as the Well of Souls grows.",
+  "An einem See in der Unterwelt versammeln sich die Toten. Die leeren Straßen füllen sich, wenn Seelen zurückkehren. Beginne am Ritualplatz und erkunde die Stadt erneut, wenn der Seelenbrunnen wächst.",
+  "City of Um",
+  "Necromancy!"
+ ],
+ [
+  "Lands",
+  "Anachronia",
+  "Anachronia",
+  "Dinosaurs roam the ruins of a dragonkin settlement. Reach the island aboard the Stormbreaker and put workers on gathering materials at base camp. The long Agility course loops past much of the island’s history.",
+  "Dinosaurier durchstreifen die Ruinen einer Siedlung der Ahnendrachen. Reise mit der Stormbreaker an und teile am Basislager Arbeiter zum Sammeln ein. Der lange Gewandtheitskurs führt an vielen Hinterlassenschaften vorbei.",
+  "Anachronia",
+  ""
+ ],
+ [
+  "NPCs",
+  "Ariane",
+  "Ariane",
+  "Ariane learned magic at the Wizards’ Tower. Her willingness to study forbidden branches of magic cost her the trust of its leadership. A threat at the tower entrance brings her back into the affairs of her old teachers.",
+  "Ariane lernte Magie im Turm der Magier. Ihre Beschäftigung mit verbotenen Zaubern kostete sie das Vertrauen der Leitung. Eine Gefahr am Eingang führt sie wieder zu ihren früheren Lehrern.",
+  "Ariane",
+  "Rune Mysteries"
+ ],
+ [
+  "NPCs",
+  "Ozan",
+  "Ozan",
+  "Ozan grew up in Al Kharid and learned to live by his wits. An old friendship with Khnum draws him to Draynor Village, where a simple attempt to catch up leads into the affairs of a criminal gang.",
+  "Ozan wuchs in Al-Kharid auf und lernte, sich mit List durchzuschlagen. Die Freundschaft zu Khnum zieht ihn nach Draynor. Aus einem geplanten Wiedersehen wird eine Begegnung mit einer Verbrecherbande.",
+  "Ozan",
+  "Stolen Hearts"
+ ],
+ [
+  "NPCs",
+  "Sir Owen",
+  "Sir Owen",
+  "Owen is a knight of the Temple Knights, a secretive order in Saradomin’s service. In Edgeville he trades his armour for a monk’s robes while awaiting orders that will test the meaning of obedience.",
+  "Owen gehört zu den Tempelrittern, einem geheimen Orden in Saradomins Dienst. In Edgeville trägt er statt seiner Rüstung eine Mönchskutte und wartet auf Befehle, die seinen Gehorsam auf die Probe stellen.",
+  "Sir Owen",
+  "The Death of Chivalry"
+ ],
+ [
+  "NPCs",
+  "Xenia",
+  "Xenia",
+  "Xenia has spent years travelling as an adventurer. At Lumbridge cemetery she stands watch over the entrance to the catacombs, where three cultists have taken a young woman named Ilona.",
+  "Xenia ist seit Jahren als Abenteurerin unterwegs. Auf dem Friedhof von Lumbridge bewacht sie den Eingang der Katakomben. Drei Kultisten haben eine junge Frau namens Ilona dorthin verschleppt.",
+  "Xenia",
+  "The Blood Pact"
+ ],
+ [
+  "NPCs",
+  "Zanik",
+  "Zanik",
+  "Zanik belongs to the Dorgeshuun, cave goblins whose ancestors turned away from the wars of the surface. Her curiosity about the people above Dorgesh-Kaan makes her eager to explore Lumbridge in person.",
+  "Zanik gehört zu den Dorgeshuun. Die Vorfahren dieser Höhlengoblins wandten sich von den Kriegen an der Oberfläche ab. Neugierig auf die Menschen über Dorgesh-Kaan möchte sie Lumbridge selbst erkunden.",
+  "Zanik",
+  "Death to the Dorgeshuun"
+ ],
+ [
+  "NPCs",
+  "Juna",
+  "Juna",
+  "Deep beneath Lumbridge Swamp, a serpent guards the tears shed by Guthix over the devastation of the God Wars. Juna cannot leave her post, so she treasures tales of the world above.",
+  "Tief unter dem Sumpf von Lumbridge bewacht eine Schlange die Tränen, die Guthix über die Verwüstung der Götterkriege vergoss. Juna kann ihren Posten nicht verlassen und liebt daher Geschichten von der Oberfläche.",
+  "Juna",
+  "Tears of Guthix"
+ ]
+]
