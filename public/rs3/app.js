@@ -215,46 +215,19 @@ function country(q,i){
  ].find(([re])=>re.test(t))?.[1]
  return match([q?.[0],q?.[13],q?.[17]].join(' '))??match(lands[i][0])??0
 }
+function heldBlade(s){
+ if(!s)return ''
+ const [lv,n,c,l]=s,w=lv>=70?22:lv>=50?17:13
+ const special=lv>=70||lv===60,guard=lv===80?'#206f9c':lv===60?'#961714':'#d7a338'
+ const points=lv===80?'0,-14 32,-22 49,-11 125,-16 176,0 127,13 53,12 32,21 0,14':lv===75?'0,-19 46,-31 38,-17 154,-17 202,0 154,17 38,17 46,31 0,19':lv===60?'0,-17 60,-17 72,-28 130,-14 152,0 131,14 72,26 59,16 0,17':'0,-'+w+' '+(l-32)+',-'+w+' '+l+',0 '+(l-32)+','+w+' 0,'+w
+ return '<svg class="blade" aria-hidden="true" viewBox="0 0 384 512"><g transform="translate(186 310) rotate(34)"><polygon stroke="#251c17" stroke-width="5" fill="'+c+'" points="'+points+'"/><path d="M3 0H'+l+'l-39 '+w+'H3Z" fill="#14152a" opacity=".37"/><path d="M9 -'+(w-3)+'H'+(l-33)+'L'+(l-7)+' 0L'+(l-38)+' -4H9Z" fill="white" opacity=".6"/><path d="'+(special?'M-8 -14L13 -42L34 -43L12 -14V14L34 43L13 42L-8 14Z':'M-6 -26H7V26H-6Z')+'" fill="'+guard+'" stroke="#422b18" stroke-width="4"/>'+(special?'<path fill="'+(lv===70?'#137cd1':c)+'" d="M-8 0L6 -11L19 0L6 11Z"/>':'')+'</g></svg>'
+}
 function paperDoll(t,weapon){
- const colours=['#996035','#be703d','#89848a','#adc1ce','#596fb3','#4d9262','#269da6','#bf3633','#785688','#445f88','#74cce1','#f57529']
- const accent=t>6?'#ffcd68':t===0?'#52301f':colours[t]
- const steel=colours[weapon],metal=colours[t]
- return `<svg viewBox="0 0 124 148" aria-hidden="true" fill="${metal}" stroke-linejoin="round">
- <ellipse cx="57" cy="139" rx="46" ry="5" fill="#402316" opacity=".29"/>
- <g stroke="#192637" stroke-width="1.5">
- <path fill="#722539" d="M56 42L37 51 24 83 7 110 35 106 50 91 61 60Z"/>
- <path fill="#a93835" stroke="none" d="M53 45L33 79 15 104 33 96 48 73Z"/>
- <path d="M64 49L79 72 92 78 87 88 71 80 55 64Z"/><path fill="#503927" d="M89 76l9 5-2 7-10 1-3-7Z"/>
- <path d="M42 77L59 81 49 110 31 130 36 137 29 141 12 129 20 119 28 118 36 99Z"/>
- <path fill="#172337" stroke="none" opacity=".44" d="M42 78L60 82 48 111 29 129 35 137 29 140 13 129 20 119 28 118 36 99Z"/>
- <path fill="#704527" d="M19 118L32 130 37 137 29 141 12 129Z"/>
- <path d="M53 80L68 78 81 103 85 126 73 131 65 108 48 94Z"/>
- <path fill="#55321e" d="M71 122L85 122 90 130 102 133 102 139 76 139Z"/>
- <path d="M67 106L81 102 86 122 72 126Z"/><path fill="#fff" opacity=".3" stroke="none" d="M75 105L80 104 85 121 79 122Z"/>
- <path d="M61 102L71 96 82 100 80 109 69 113Z"/>
- <path d="M43 40L63 37 76 51 70 71 78 86 55 93 34 85 41 65Z"/>
- <path fill="#162137" opacity=".34" stroke="none" d="M46 46L60 50 58 76 52 89 35 84Z"/>
- <path fill="#fff" opacity=".27" stroke="none" d="M61 41L74 51 71 63 63 53Z"/>
- <path fill="#573926" d="M40 68L71 69 72 75 40 74Z"/><path fill="#ffc568" d="M62 68h8v8h-8Z"/>
- <path d="M41 49L55 52 49 69 57 81 45 87 34 70Z"/>
- <path d="M32 54L39 42 51 41 61 54 51 62 34 60Z"/>
- <path stroke="none" fill="#fff" opacity=".27" d="M33 54L40 43 50 42 47 54Z"/>
- <path stroke="${accent}" stroke-width="3" fill="none" d="M35 58L50 60 59 54"/>
- <path d="M37 69L49 65 57 79 45 85Z"/>
- <path fill="#8d2732" d="M53 42L47 18 42 16 26 23 19 36 17 20 30 7 44 5 59 10 63 25Z"/>
- <path fill="#da4b3b" stroke="none" d="M19 23L32 11 46 8 55 10 45 6 30 8 18 20Z"/>
- <path d="M44 36L43 21 51 11 65 10 77 19 79 35 67 46 52 44Z"/>
- <path fill="#fff" opacity=".26" stroke="none" d="M51 12L65 11 76 19 61 21 53 24Z"/>
- <path fill="#152839" d="M57 23L81 21 77 29 62 31Z"/>
- <path stroke="none" fill="#98f1ff" d="M64 25L77 24 72 27 66 27Z"/>
- <path d="M60 29L79 27 77 39 68 46 61 41Z"/>
- <path stroke="#203041" stroke-width="2" d="M66 32L67 39M71 31L72 37"/>
- ${t>6?'<path fill="#ffc862" d="M39 14L52 22 58 19 54 32 46 28Z"/><path fill="#67e0f6" d="M43 51L48 46 53 51 48 56Z"/>':''}
- <g transform="translate(52 85) rotate(32)">
- <path fill="#674424" d="M-15 -2H12V2H-15Z"/><path fill="${steel}" d="M9 -5L${45+weapon} -4  ${56+weapon} 0 ${45+weapon} 5H9Z"/>
- <path fill="#fff" stroke="none" opacity=".5" d="M10 -4L${45+weapon} -3 ${54+weapon} 0H10Z"/>
- <path fill="#ffc767" d="M6 -11H11V11H6Z"/><path fill="${t===0?'#dca571':metal}" d="M-7 -5L0 -6 5 -3 4 5-5 6-9 2Z"/>
- </g></g></svg>`
+ const frame=[1,1,2,2,3,4,5,6,7,3,5,7][t]
+ const tint=['none','saturate(1.6) brightness(1.23)','brightness(.83)','brightness(1.2)','none','none','none','none','hue-rotate(235deg)','brightness(.8) hue-rotate(-20deg)','hue-rotate(28deg) brightness(1.24)','none'][t]
+ const [lv,name,color]=tierData[weapon]
+ const length=lv===80?176:lv===60?152:116+weapon*6
+ return '<div class="roadSprite" style="background-position:'+frame%4*100/3+'% '+(frame>3?100:0)+'%;filter:'+tint+'"></div>'+heldBlade([lv,name,color,length])
 }
 function road(next,url,n,list){
  const island=next?.[0]==='Learning the Ropes',i=locationFor(next),a=equipment('Defence'),w=equipment('Attack'),j=tierData.indexOf(a),ch=chapters.findIndex(c=>c.includes(next))
@@ -677,7 +650,7 @@ async function render(){
  main.innerHTML=route==='Home'?home():title()+(route==='Combat'?A('Powers',label('Powers')+' →','secondary'):'')+guideList(route)+(route==="Combat"?shot("Combat"):"");calcInit()
  }catch(err){console.error(err);if(token===serial)main.innerHTML=panel(l('Could not load this section.','Bereich konnte nicht geladen werden.')+' '+btn('refresh',l('Retry','Erneut versuchen')))}
 }
-const snow=()=>{const on=localStorage.getItem('scape.christmas')==='on';document.body.classList.toggle('winter',on);$('#snow').setAttribute('aria-pressed',String(on))}
+const snow=()=>{const on=localStorage.getItem('scape.christmas')==='on';document.body.classList.toggle('winter',on);$('#snow').setAttribute('aria-checked',String(on))}
  $('#snow').onclick=()=>{localStorage.setItem('scape.christmas',document.body.classList.contains('winter')?'off':'on');snow()};snow()
  $('#game').onchange=()=>{localStorage.setItem('scape.game','osrs');$('#game').selectedIndex=0;location.href='index.html#home'}
 $('#lang').onclick=ev=>{if(!ev.target.dataset.code)return;de=ev.target.dataset.code==='de';localStorage.setItem('scape.language',de?'de':'en');render()}

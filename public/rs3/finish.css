@@ -1,0 +1,27 @@
+#snow{flex:none;padding:0;border:1px solid #799ca9;border-radius:24px;width:55px;height:29px;position:relative;margin-left:0;
+ background:#081c26;box-shadow:inset 0 2px 4px #0e0807a6,0 1px #fff3c633;transition:background .22s}
+#snow:before{content:"";position:absolute;inset:-8px -3px}
+#snow span{position:absolute;display:grid;place-items:center;top:2px;left:2px;width:23px;height:23px;
+ border:1px solid #dfcfac;border-radius:50%;background:#476877;box-shadow:0 1px 3px #000a;transition:transform .22s}
+#snow svg{width:17px;height:17px;color:#fff4d7}
+#snow[aria-checked=true]{background:linear-gradient(#1a466d,#568ec6);border-color:#9fcdf2}
+#snow[aria-checked=true] span{transform:translateX(26px);background:#effbff;border-color:#fff;box-shadow:0 0 7px #b0ecff}
+#snow[aria-checked=true] svg{color:#21517b}
+#snow:is(:focus-visible,:hover){outline:2px solid #eac57b;outline-offset:3px}
+@media(max-width:740px){#search{width:calc(100% - 65px)}}
+@media(prefers-reduced-motion:reduce){#snow span{transition:none}}
+.road3 .cutout{aspect-ratio:3/4;max-width:none;height:min(68%,32cqw);bottom:2%;pointer-events:none}
+.road3{container-type:inline-size}
+.roadSprite,.cutout .blade{position:absolute;inset:0}
+.roadSprite{background:url(../heroes.png) no-repeat 0 0/400% 200%;image-rendering:pixelated}
+footer .sjHall div{margin-bottom:0}
+footer .sjHall{background:#102630;color:#e3eff4;border-color:#536f79;box-shadow:inset 0 0 0 2px #314e5b;text-align:left}
+footer .sjMaker{background:linear-gradient(95deg,#112b38 12%,#132f3fef 56%,#132f3f80),url(path0.webp) center top/100% auto;border-color:#416472}
+footer .sjKnight{background:#184253 url(../heroes.png) 33.333% 100%/400% 200%;box-shadow:0 0 0 3px #12222c,0 0 0 4px #b39557}
+footer .sjBoards>div+div{border-color:#416472}
+footer .sjHall a:not(.sjAddress){background:#173947;box-shadow:inset 0 0 0 2px #214453}
+footer .sjHall a:hover{color:white;background:#235566}
+footer .sjHall small,footer .sjHall .sjAddress{color:#94e6ed}
+footer .byline{margin:18px 0 6px}
+footer{text-align:center}
+.winter .sjHall:before{content:"";position:absolute;inset:-3px 0 auto;height:17px;background:url(../frost.svg) repeat-x top left/192px 17px;pointer-events:none}

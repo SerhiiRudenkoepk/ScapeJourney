@@ -1,6 +1,25 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RuneScape 3 · ScapeJourney</title><link rel="stylesheet" href="rs3/style.css"></head><body>
-<header><div class="top wrap"><a class="brand" href="#Home">Scape<span>Journey</span></a><select id="game" aria-label="Game / Spiel"><option selected>RS3</option><option>OSRS</option></select><form id="search"><input type="search" aria-label="Search / Suche" autocomplete="off" id="query"></form><button id="snow" aria-label="Snow / Schnee">❄</button><div id="lang" role="group" aria-label="Language / Sprache"></div><button id="player"></button></div><div id="mast"></div><nav><div class="wrap" id="nav"></div></nav></header>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RuneScape 3 · ScapeJourney</title><link rel="stylesheet" href="rs3/style.css"><link rel="stylesheet" href="posthouse.css"><link rel="stylesheet" href="rs3/finish.css"></head><body>
+<header><div class="top wrap"><a class="brand" href="#Home">Scape<span>Journey</span></a><select id="game" aria-label="Game / Spiel"><option selected>RS3</option><option>OSRS</option></select><form id="search"><input type="search" aria-label="Search / Suche" autocomplete="off" id="query"></form><button type="button" id="snow" role="switch" aria-checked="false" aria-label="Snow / Schnee" data-original><span><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path id="ice" d="M12 2v20M9 4l3 3 3-3M9 20l3-3 3 3"/><use href="#ice" transform="rotate(60 12 12)"/><use href="#ice" transform="rotate(120 12 12)"/></svg></span></button><div id="lang" role="group" aria-label="Language / Sprache"></div><button id="player"></button></div><div id="mast"></div><nav><div class="wrap" id="nav"></div></nav></header>
 <div class="wrap" id="trail"></div><main class="wrap" id="main" aria-live="polite"></main>
-<footer class="wrap"><div><b>ScapeJourney · RuneScape 3</b> &nbsp; © 2026 Serhii Rudenko &nbsp; <a href="mailto:supportscapejourney@gmail.com">Support</a> · <a href="https://ko-fi.com/ookamidesu">Ko-fi</a></div>
-<small id="credits"></small> <small>RuneScape © Jagex Ltd. <a href="https://runescape.wiki/">RuneScape Wiki contributors</a> · <a href="https://creativecommons.org/licenses/by-nc-sa/3.0/">CC BY-NC-SA 3.0</a> · <a href="#Sources">Sources / Quellen</a></small></footer>
-<script src="api-config.js"></script><script type="module" src="rs3/app.js"></script></body></html>
+<footer class="wrap"><div class="sjHall" data-original>
+ <div class="sjMaker">
+  <div class="sjKnight" aria-hidden="true"></div>
+  <div><small><span lang="en">Made by</span><span lang="de">Erstellt von</span></small><strong>Serhii Rudenko</strong>
+  <span lang="en">I built ScapeJourney to keep track of quests and the stories behind them.</span><span lang="de">Mit ScapeJourney behalte ich den Überblick über Quests und die Geschichten dahinter.</span></div>
+ </div>
+ <div class="sjBoards">
+  <div class="sjContact"><span class="sjMail" aria-hidden="true"></span>
+   <div><strong><span lang="en">Spotted a mistake?</span><span lang="de">Fehler entdeckt?</span></strong>
+   <span lang="en">Tell me what needs fixing and include the page link.</span><span lang="de">Sag mir, was ich korrigieren soll, und schick mir den Link zur Seite.</span>
+   <a class="sjAddress" href="mailto:supportscapejourney@gmail.com">supportscapejourney@gmail.com</a></div>
+   <a href="mailto:supportscapejourney@gmail.com?subject=ScapeJourney%20%7C%20Feedback"><span lang="en">Email me</span><span lang="de">E-Mail senden</span> <span aria-hidden="true">↗</span></a>
+  </div>
+  <div class="sjCoffee"><span class="sjMug" aria-hidden="true"></span>
+   <div><strong><span lang="en">Buy me a coffee</span><span lang="de">Spendier mir einen Kaffee</span></strong>
+   <span lang="en">If a guide saved you a trip back to Lumbridge, you can leave a tip on Ko-fi.</span><span lang="de">Hat dir ein Guide den Rückweg nach Lumbridge erspart? Dann kannst du mir auf Ko-fi ein Trinkgeld dalassen.</span></div>
+   <a href="https://ko-fi.com/ookamidesu" target="_blank" rel="noopener noreferrer"><span lang="en">Support on Ko-fi</span><span lang="de">Auf Ko-fi unterstützen</span> <span aria-hidden="true">↗</span></a>
+  </div>
+ </div>
+</div>
+<div class="byline">© 2026 Serhii Rudenko · ScapeJourney · RuneScape 3</div><small id="credits"></small> <small>RuneScape © Jagex Ltd. <a href="https://runescape.wiki/">RuneScape Wiki contributors</a> · <a href="https://creativecommons.org/licenses/by-nc-sa/3.0/">CC BY-NC-SA 3.0</a> · <a href="#Sources">Sources / Quellen</a></small></footer>
+<script type="module" src="rs3/app.js"></script></body></html>

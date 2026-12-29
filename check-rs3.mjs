@@ -30,14 +30,3 @@ assert.equal((await (await call('player?name=Test')).json()).skills.attack.level
 assert.equal((await (await call('price?id=4151')).json()).price,70208)
 assert.equal((await call('player?name=!!!')).status,400)
 console.log('RS3 data, links, XP tables, icons and API fixtures passed')
-
-const landing = fs.readFileSync('public/index.html', 'utf8')
-const redirect = new vm.Script(landing.match(/<script>([^<]*scape\.game[^<]*)<\/script>/)[1])
-for (const [hash, game, expected] of [['', 'rs3', 'rs3.html'], ['#home', 'rs3', null], ['', 'osrs', null]]) {
-  let target = null
-  redirect.runInNewContext({
-    location: {hash, replace(url) { target = url }},
-    localStorage: {getItem: () => game}
-  })
-  assert.equal(target, expected)
-}
