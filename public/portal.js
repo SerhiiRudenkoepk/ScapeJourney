@@ -22,7 +22,7 @@ $('#find').oninput=render;drawTrail();document.body.classList.add("scenic");$("#
 let [title,p,d]=cats[k],x=skills.find(s=>s[0]===id),s=$('#find').value.trim().toLowerCase()
 if(k==="skills"&&x)document.querySelector('.skillbook a[href="#skills/'+x[0]+'"]')?.setAttribute("aria-current","page")
 paintBanner(k,x?.[0]);$('#tabs').innerHTML=handbookNav(k)
-$('#user').textContent=user+' ▾';$('#find').placeholder=k==='quests'?'Search quests, rewards, items or NPCs…':'Search skills, guides, quests or items…'
+$('#user').textContent=(user||'Character')+' ▾';$('#find').placeholder=k==='quests'?'Search quests, rewards, items or NPCs…':'Search skills, guides, quests or items…'
 $('#title').textContent=k==='home'?d:k==='quests'?'Quest journey':k==='skills'&&x?x[0]+' training':title
 document.title=$('#title').textContent+' · ScapeJourney'
 $('#crumb').textContent='OLD SCHOOL RUNESCAPE   /   '+(k==='quests'?'FREE & MEMBERS':k==='skills'&&x?x[1].endsWith('*')?'MEMBERS':'FREE & MEMBERS':'PLAYER HANDBOOK')

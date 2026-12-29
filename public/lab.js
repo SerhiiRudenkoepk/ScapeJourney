@@ -1,6 +1,6 @@
 const $=s=>document.querySelector(s),views=['Quest handbook','Dusk archive','Regional gazetteer','Adventurer’s journal','Quest route','Rewards ledger','Field guide','Supply index','Quest board','Evening planner'],titles=['Free-to-play quests','Quest archive','Explore Gielinor','Adventure journal','Recommended quest order','Quest rewards','Quest field guide','Items to bring','Quest progress','Plan a session'],q=quests.slice(0,22),statusNames=['Not started','In progress','Completed','Locked'],symbols=['○','▶','✓','◆'],pop=$('#pop'),lookup=id=>q.find(x=>x.id===id);
 q.forEach((x,i)=>{[x.area,x.npc,x.items,x.reward]=details[i];x.pic=i<15?i:[8,3,6,11,5,14,15][i-15];x.idx=i+1;x.year=({prince:2001,shield:2001,runes:2003,misthalin:2017})[x.id]||x.year});
-let v=Math.min(10,Math.max(1,parseInt(location.hash.slice(1))||1)),user=localStorage.person||'OokamiDesu',progress,filter='All',order='Journey',sel='runes',time=30;
+let v=Math.min(10,Math.max(1,parseInt(location.hash.slice(1))||1)),user=(localStorage.person||'').trim(),progress,filter='All',order='Journey',sel='runes',time=30;
 function load(){progress=JSON.parse(localStorage['user:'+user.toLowerCase()]||'{}');delete progress.mining;sel=q.find(x=>progress[x.id]===1)?.id||q.find(x=>!progress[x.id])?.id||'cook'}
 load();
 const points=()=>q.reduce((n,x)=>n+(progress[x.id]===2?x.qp:0),0),st=x=>progress[x.id]||(x.qpReq>points()?3:0),req=x=>x.qpReq?x.qpReq+' QP':x.id==='knight'?'10 Mining':x.id==='shield'?'Partner':x.combat?'Combat':'None tracked';

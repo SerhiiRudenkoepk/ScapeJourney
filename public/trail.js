@@ -33,6 +33,7 @@ function importData(data){
  localStorage[profileKey()]=JSON.stringify(a);note=msg.join(' ')
 }
 async function refreshPlayer(){
+ if(!user)return character()
  if(busy)return
  busy=true;$("#trail").hidden=false;note='Looking up '+user+'…';drawTrail()
  try{const r=await fetch(apiUrl('/api/player?name='+encodeURIComponent(user)),{signal:AbortSignal.timeout(14000)})
@@ -51,7 +52,7 @@ function drawTrail(){
  const caption=target?(state.get(target)===1?'In progress':'Up next')+' · '+target.name:'Journal complete'
  const chapterIndex=target?Math.floor(target.i/16):0
  const resume=(!location.hash||location.hash==='#home')?anchor(target?'quests/ch'+chapterIndex:'quests','<span><small>'+(target?'Chapter '+(chapterIndex+1)+' · '+arcs[chapterIndex][0]:'All quests complete')+'</small>'+(target?'Continue':'Review')+' your journey</span><b aria-hidden=true>→</b>','resumeJourney'):''
- $('#trail').innerHTML='<div class=trailhead><b>'+esc(user)+'</b><span>Total '+total(a)+'</span><span>'+count+' / '+max+' '+label+'</span><button id=look '+(busy?'disabled':'')+'>'+(busy?'Checking…':a.statsTime||a.questTime?'Refresh':'Sync player')+'</button><button id=details>Character</button></div><div class=land>'+skillGrid(a)+'<div class=stage><div class="road '+(scene?'regional':'')+'" '+bg+' role=img aria-label="'+esc(place)+', '+gear[rank]+', '+(sword?.[1]||'starter sword')+', '+count+' of '+max+' complete"><div class=lane><div class=marker style="left:'+100*count/max+'%">'+sprite(rank)+heldBlade(sword)+'</div></div></div><div class=where><b>'+esc(place)+'</b> · '+esc(caption)+'</div>'+resume+'<div class=kit><span>'+glyph('Defence')+gear[rank]+'</span><span>'+glyph('Attack')+(sword?.[1]||'Starter sword')+'</span><button type=button id=mode title="Switch between free and members’ equipment">'+(a.free?'Free gear':'All gear')+'</button></div></div></div>'+(note?'<div role=status class=message>'+esc(note)+'</div>':'')
+ $('#trail').innerHTML='<div class=trailhead><b>'+esc(user||'Character')+'</b><span>Total '+total(a)+'</span><span>'+count+' / '+max+' '+label+'</span><button id=look '+(busy?'disabled':'')+'>'+(busy?'Checking…':a.statsTime||a.questTime?'Refresh':'Sync player')+'</button><button id=details>Character</button></div><div class=land>'+skillGrid(a)+'<div class=stage><div class="road '+(scene?'regional':'')+'" '+bg+' role=img aria-label="'+esc(place)+', '+gear[rank]+', '+(sword?.[1]||'starter sword')+', '+count+' of '+max+' complete"><div class=lane><div class=marker style="left:'+100*count/max+'%">'+sprite(rank)+heldBlade(sword)+'</div></div></div><div class=where><b>'+esc(place)+'</b> · '+esc(caption)+'</div>'+resume+'<div class=kit><span>'+glyph('Defence')+gear[rank]+'</span><span>'+glyph('Attack')+(sword?.[1]||'Starter sword')+'</span><button type=button id=mode title="Switch between free and members’ equipment">'+(a.free?'Free gear':'All gear')+'</button></div></div></div>'+(note?'<div role=status class=message>'+esc(note)+'</div>':'')
  if(resume) $('.resumeJourney').onclick=()=>{journalAccess=journalDiff=journalFilter=''}
  $('#mode').onclick=()=>{const p=profile();p.free=!p.free;localStorage[profileKey()]=JSON.stringify(p);drawTrail()}
  $('#look').onclick=refreshPlayer;$('#details').onclick=character;$('#user').onclick=character
